@@ -4,199 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Nimit Jain is the founder and CEO of Insturix, a vibe production platform in Noida, India. He also studies business, speaks at events and works on side projects.">
-  <meta name="theme-color" content="#f3efe6">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..78,700..900&family=Inter:wght@400..800&family=JetBrains+Mono:wght@500..800&display=swap">
+  <meta name="theme-color" content="#ffffff">
   <title>Nimit Jain, Founder &amp; CEO of Insturix</title>
-  <style>:root{
-  --paper:#f3efe6;
-  --paper-2:#e7e0d4;
-  --ink:#0a0a09;
-  --ink-2:#141412;
-  --muted:#615d56;
-  --rule:#1b1b18;
-  --signal:#ff4b1f;
-  --signal-2:#d93a16;
-  --acid:#dfff00;
-  --pad:clamp(20px,4vw,68px);
-  --display:Archivo,"Arial Narrow",Bahnschrift,"Roboto Condensed",sans-serif-condensed,"Liberation Sans Narrow","Nimbus Sans Narrow","Helvetica Neue",Arial,sans-serif;
-  --sans:Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
-  --mono:"JetBrains Mono","SFMono-Regular",ui-monospace,Consolas,"Liberation Mono",monospace;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;background:var(--paper);color:var(--ink);overflow-x:hidden}
-body{margin:0;font-family:var(--sans);font-size:16px;line-height:1.45;overflow-x:hidden;background:var(--paper);color:var(--ink)}
-a{color:inherit;text-decoration:none}
-img,svg{display:block;max-width:100%}
-button{font:inherit}
-::selection{background:var(--signal);color:#fff}
-:focus-visible{outline:3px solid var(--signal);outline-offset:4px}
-.progress{position:fixed;z-index:100;left:0;right:0;top:0;height:4px;background:transparent;pointer-events:none}
-.progress span{display:block;width:0;height:100%;background:var(--signal)}
-.site-header{height:82px;padding:0 var(--pad);display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(10,10,9,.22);position:sticky;top:0;z-index:90;background:color-mix(in srgb,var(--paper) 91%,transparent);backdrop-filter:blur(14px)}
-.wordmark{font-size:clamp(20px,2vw,30px);font-weight:900;letter-spacing:-.06em}
-.site-nav{display:flex;align-items:center;gap:clamp(20px,3vw,48px);font-size:12px;font-weight:850;text-transform:uppercase;letter-spacing:.04em}
-.site-nav>a:not(.nav-cta){position:relative;padding:10px 0}
-.site-nav>a:not(.nav-cta)::after{content:"";position:absolute;height:2px;left:0;right:100%;bottom:2px;background:var(--signal);transition:right .18s linear}
-.site-nav>a:hover::after{right:0}
-.nav-cta{background:var(--ink);color:var(--paper);padding:15px 22px;display:flex;gap:18px;align-items:center}
-.nav-cta:hover{background:var(--signal)}
-.menu-button{display:none;border:2px solid var(--ink);background:none;padding:9px 13px;font-size:12px;text-transform:uppercase;font-weight:800}
-.section-paper{position:relative;padding:clamp(70px,9vw,140px) var(--pad);background:var(--paper)}
-.section-ink{position:relative;padding:clamp(80px,10vw,150px) var(--pad);background:var(--ink);color:var(--paper)}
-.section-signal{padding:clamp(75px,9vw,130px) var(--pad);background:var(--signal);color:var(--ink);display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(50px,8vw,130px);border-top:3px solid var(--ink);border-bottom:3px solid var(--ink)}
-.section-label{font:800 12px/1 var(--mono);text-transform:uppercase;letter-spacing:.12em;display:flex;align-items:center;gap:13px;margin-bottom:clamp(30px,5vw,70px)}
-.section-label span{color:var(--signal)}
-.section-signal .section-label span{color:var(--paper)}
-.section-ink .section-label span{color:var(--signal)}
-.button{display:inline-flex;align-items:center;justify-content:space-between;gap:28px;padding:16px 20px;min-width:220px;text-transform:uppercase;font-weight:900;font-size:12px;letter-spacing:.02em;border:2px solid currentColor;transition:transform .12s linear,background .12s linear,color .12s linear}
-.button:hover{transform:translate(-4px,-4px);box-shadow:4px 4px 0 currentColor}
-.button-accent{background:var(--signal);border-color:var(--signal);color:var(--ink)}
-.button-accent:hover{background:var(--acid);border-color:var(--acid)}
-.button-dark{background:var(--ink);border-color:var(--ink);color:var(--paper)}
-.button-dark:hover{background:var(--signal);border-color:var(--signal)}
-.text-link{font-weight:800;border-bottom:2px solid var(--ink);padding-bottom:4px}
-.text-link:hover{color:var(--signal);border-color:var(--signal)}
-.hero{padding-top:clamp(36px,5vw,76px);padding-bottom:70px;min-height:calc(100vh - 82px);overflow:hidden}
-.hero-kicker{font:800 clamp(10px,1vw,13px)/1 var(--mono);text-transform:uppercase;letter-spacing:.06em;display:flex;align-items:center;gap:18px;margin-bottom:22px;position:relative;z-index:3}
-
-.hero-grid{display:grid;grid-template-columns:minmax(490px,.95fr) minmax(470px,1.05fr);min-height:590px;align-items:stretch;position:relative;z-index:2}
-.hero-copy{position:relative;z-index:3;display:flex;flex-direction:column;justify-content:space-between;padding:5px 0 56px}
-.hero h1{font-family:var(--display);font-stretch:condensed;text-transform:uppercase;font-size:clamp(78px,10vw,166px);line-height:.75;letter-spacing:-.085em;margin:0;font-weight:1000;max-width:6.3ch}
-.hero h1 span{display:block}
-.hero h1 span:nth-child(2){padding-left:.02em}
-.hero h1 span:last-child{position:relative}
-.hero h1 span:last-child::after{content:"";width:.15em;height:.15em;background:var(--signal);display:inline-block;border-radius:50%;margin-left:.04em}
-.hero-lower{display:grid;grid-template-columns:minmax(190px,1fr) minmax(160px,.8fr);gap:22px 35px;align-items:end;max-width:630px;margin-top:45px}
-.hero-statement{font-size:clamp(16px,1.45vw,23px);line-height:1.26;margin:0;font-weight:650;max-width:27ch;border-left:1px solid var(--ink);padding-left:18px}
-.identity{display:flex;flex-direction:column;text-transform:uppercase;line-height:1.3}
-.identity strong{font-size:14px}
-.identity span{font-size:11px;color:var(--muted)}
-.hero-lower .button{grid-column:1/2;margin-top:5px}
-.hero-visual{position:relative;min-height:590px;isolation:isolate}
-.portrait-wrap{position:absolute;inset:0 -2vw -1px -8vw;z-index:2;overflow:hidden;clip-path:polygon(15% 0,100% 0,100% 100%,0 100%,8% 78%,2% 63%,12% 42%)}
-.portrait-wrap::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--paper) 0%,rgba(243,239,230,.55) 10%,transparent 32%),linear-gradient(0deg,var(--paper) 0%,transparent 22%);pointer-events:none}
-.portrait-wrap img{width:100%;height:100%;object-fit:cover;object-position:55% center;filter:grayscale(1) contrast(1.2) brightness(1.03);mix-blend-mode:multiply}
-.phoenix{width:100%;height:auto}
-.phoenix-back{position:absolute;z-index:3;color:var(--signal);width:78%;right:-10%;top:0;opacity:.72;filter:drop-shadow(0 0 25px rgba(255,75,31,.08));transform:rotate(-2deg);mix-blend-mode:multiply;mask-image:linear-gradient(90deg,transparent 0 30%,#000 52%);-webkit-mask-image:linear-gradient(90deg,transparent 0 30%,#000 52%);pointer-events:none}
-.orbit{position:absolute;border:1px solid rgba(10,10,9,.15);border-radius:50%;z-index:0}
-.orbit-a{width:74%;aspect-ratio:1;right:0;top:5%}
-.orbit-b{width:48%;aspect-ratio:1;right:13%;top:18%}
-.visual-index{position:absolute;right:0;top:51%;z-index:4;border-left:1px solid var(--ink);padding:0 0 0 18px;display:flex;flex-direction:column;text-transform:uppercase}
-.visual-index b{font-size:22px;margin-bottom:14px}
-.visual-index span{font-size:10px;font-weight:800;line-height:1.35}
-.torn-divider{height:115px;position:absolute;left:-1%;right:-1%;bottom:280px;background:var(--ink);z-index:7;clip-path:polygon(0 38%,12% 32%,22% 40%,36% 31%,51% 40%,66% 29%,78% 36%,91% 27%,100% 33%,100% 100%,0 100%)}
-.hero-cards{position:relative;z-index:8;display:grid;grid-template-columns:repeat(3,1fr);max-width:1120px;margin:0 auto -18px;top:24px}
-.hero-card{min-height:295px;border:2px solid var(--ink);padding:22px;position:relative;display:flex;flex-direction:column;transition:transform .15s linear}
-.hero-card:hover{transform:translateY(-10px)}
-.hero-card.light{background:var(--paper)}
-.hero-card.dark{background:var(--ink);color:var(--paper)}
-.card-no{font:900 13px/1 var(--mono);color:var(--signal)}
-.card-arrow{position:absolute;right:20px;top:18px;font-size:21px}
-.hero-card h2{font-size:25px;text-transform:uppercase;letter-spacing:-.04em;margin:16px 0 5px}
-.hero-card p{font-size:13px;max-width:28ch;margin:0;color:var(--muted)}
-.hero-card.dark p{color:#bdb8ae}
-.hero-card strong{font-size:11px;text-transform:uppercase;margin-top:auto;padding-top:15px;border-top:1px solid currentColor;color:var(--signal)}
-.mini-graphic{height:80px;margin:16px -22px 0;position:relative;overflow:hidden;border-top:1px solid currentColor}
-.contour{background:repeating-radial-gradient(ellipse at 70% 100%,transparent 0 8px,rgba(10,10,9,.16) 9px 10px)}
-.staircase{background:var(--paper);display:flex;align-items:flex-end;gap:7px;padding:14px 35px}
-.staircase i{display:block;width:16%;border:1px solid var(--signal);height:24%}.staircase i:nth-child(2){height:43%}.staircase i:nth-child(3){height:65%}.staircase i:nth-child(4){height:92%;background:rgba(255,75,31,.12)}
-.solar{background:var(--ink)}
-.solar::before,.solar::after{content:"";position:absolute;left:50%;top:50%;border:1px solid #77736b;border-radius:50%;transform:translate(-50%,-50%)}
-.solar::before{width:170px;height:56px}.solar::after{width:120px;height:34px}
-.solar i{position:absolute;width:20px;height:20px;border-radius:50%;background:var(--signal);left:54%;top:38%;box-shadow:0 0 30px var(--signal)}
-.hero-side-note,.hero-location{position:absolute;z-index:8;bottom:55px;text-transform:uppercase;font:700 10px/1.5 var(--mono)}
-.hero-side-note{left:22px;writing-mode:vertical-rl;transform:rotate(180deg);color:var(--paper)}
-.hero-location{right:var(--pad);text-align:right;color:var(--paper)}
-.hero-location span{color:#bcb8ae}
-.marquee{background:var(--ink);color:var(--paper);border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);overflow:hidden;padding:13px 0;white-space:nowrap}
-.marquee-track{display:flex;width:max-content;animation:marquee 95s linear infinite;font:900 12px/1 var(--mono);letter-spacing:.18em;will-change:transform;backface-visibility:hidden}.marquee-group{display:flex;align-items:center;gap:26px;padding-right:26px;flex:none}
-.marquee-track i{color:var(--signal);font-style:normal}
-@keyframes marquee{to{transform:translate3d(-50%,0,0)}}
-.about{padding-top:clamp(95px,11vw,160px)}
-.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(50px,9vw,150px);align-items:start}
-.about-title{position:relative;min-height:530px}
-.about-title h2,.insturix h2,.record-heading h2,.backing h2,.writing-heading h2,.contact h2{font-family:var(--display);font-size:clamp(72px,9vw,150px);line-height:.78;letter-spacing:-.075em;text-transform:uppercase;margin:0;font-weight:1000}
-em{font-style:normal;color:var(--signal)}
-.phoenix-mark{position:absolute;width:360px;color:var(--signal);opacity:.12;left:26%;bottom:-30px;transform:rotate(9deg)}
-.about-copy{padding-top:15px}
-.about-copy .lede{font-size:clamp(25px,3vw,43px);line-height:1.05;letter-spacing:-.045em;color:var(--ink);font-weight:750;margin:0 0 34px}
-.about-copy p{font-size:clamp(16px,1.45vw,20px);max-width:58ch;color:var(--muted)}
-.about-actions{display:flex;align-items:center;gap:28px;flex-wrap:wrap;margin-top:42px}
-.stats{margin-top:clamp(75px,9vw,130px);display:grid;grid-template-columns:repeat(4,1fr);border:2px solid var(--ink)}
-.stats>div{padding:clamp(22px,3vw,42px);border-right:1px solid var(--ink);display:flex;align-items:flex-end;justify-content:space-between;gap:15px}
-.stats>div:last-child{border-right:0}
-.stats strong{font-family:var(--display);font-size:clamp(50px,6vw,92px);letter-spacing:-.07em;line-height:.8}
-.stats span{font:750 10px/1.45 var(--mono);text-transform:uppercase;color:var(--muted)}
-.insturix{overflow:hidden}
-.insturix::after{content:"INSTURIX";position:absolute;right:-.04em;top:80px;font:1000 clamp(120px,23vw,380px)/.75 var(--display);letter-spacing:-.09em;color:rgba(243,239,230,.028);pointer-events:none}
-.insturix-intro{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(50px,8vw,140px);align-items:end;position:relative;z-index:2}
-.eyebrow{text-transform:uppercase;font:800 11px/1 var(--mono);letter-spacing:.13em;color:var(--signal);margin:0 0 25px}
-.insturix-copy p{font-size:clamp(18px,2vw,28px);line-height:1.25;color:#bcb7ad;margin:0 0 36px}
-.production-list{border-top:1px solid #4c4943;margin-top:clamp(70px,9vw,130px);position:relative;z-index:2}
-.production-list article{display:grid;grid-template-columns:72px .75fr 1.25fr .7fr;align-items:center;gap:22px;border-bottom:1px solid #4c4943;padding:25px 0;transition:padding .15s linear,background .15s linear,color .15s linear}
-.production-list article:hover{background:var(--signal);color:var(--ink);padding-left:20px;padding-right:20px}
-.production-list span{font:800 11px/1 var(--mono);color:var(--signal)}
-.production-list article:hover span{color:var(--ink)}
-.production-list h3{font-family:var(--display);font-size:clamp(35px,4vw,70px);text-transform:uppercase;letter-spacing:-.055em;margin:0;line-height:.8}
-.production-list p{color:#aaa59c;margin:0;font-size:14px;max-width:44ch}
-.production-list article:hover p{color:var(--ink)}
-.production-list b{font:800 10px/1.4 var(--mono);text-transform:uppercase;text-align:right;color:#aaa59c}
-.production-list article:hover b{color:var(--ink)}
-.record-heading{display:grid;grid-template-columns:1.1fr .65fr;gap:clamp(50px,8vw,130px);align-items:end}
-.record-heading p{font-size:clamp(17px,1.7vw,24px);line-height:1.3;color:var(--muted);margin:0}
-.backing-copy h2{font-size:clamp(70px,8vw,130px)}
-.backing-copy p{font-size:18px;max-width:34ch}
-.stamps{border:2px solid var(--ink)}
-.stamps div{padding:24px 28px;border-bottom:2px solid var(--ink);font-family:var(--display);font-size:clamp(26px,3vw,48px);text-transform:uppercase;font-weight:1000;letter-spacing:-.04em;display:flex;justify-content:space-between;align-items:center;transition:background .12s linear,color .12s linear}
-.stamps div:last-child{border-bottom:0}
-.stamps div:hover{background:var(--ink);color:var(--paper)}
-.stamps span{font:800 10px/1 var(--mono)}
-.writing-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:40px}
-.writing-heading h2{font-size:clamp(70px,8.5vw,140px)}
-.writing-list{border-top:2px solid var(--ink);margin-top:clamp(65px,8vw,115px)}
-.writing-list a{display:grid;grid-template-columns:.45fr 1.25fr .85fr 35px;gap:30px;align-items:center;padding:30px 8px;border-bottom:1px solid var(--ink);transition:padding .12s linear,background .12s linear,color .12s linear}
-.writing-list a:hover{padding-left:22px;padding-right:22px;background:var(--signal)}
-.writing-list span{font:800 10px/1.4 var(--mono);text-transform:uppercase;color:var(--signal)}
-.writing-list a:hover span{color:var(--ink)}
-.writing-list h3{font-family:var(--display);font-size:clamp(29px,3vw,50px);text-transform:uppercase;letter-spacing:-.045em;line-height:.9;margin:0}
-.writing-list p{color:var(--muted);font-size:14px;margin:0}
-.writing-list a:hover p{color:var(--ink)}
-.writing-list b{font-size:22px;text-align:right}
-.contact{min-height:95vh;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}
-.contact-content{position:relative;z-index:3}
-.contact-content>p{text-transform:uppercase;font:800 11px/1 var(--mono);letter-spacing:.11em;color:#aaa59b}
-.contact h2{font-size:clamp(85px,13vw,220px);max-width:8ch;margin-top:30px}
-.contact h2 a:hover em{color:var(--acid)}
-.contact-phoenix{position:absolute;width:min(700px,60vw);right:-7%;top:4%;color:var(--signal);opacity:.25;transform:rotate(8deg)}
-.contact-links{position:relative;z-index:3;display:grid;grid-template-columns:repeat(4,1fr);border:1px solid #57534b;margin-top:100px}
-.contact-links a{padding:20px;border-right:1px solid #57534b;text-transform:uppercase;font:800 11px/1 var(--mono);display:flex;justify-content:space-between}
-.contact-links a:last-child{border-right:0}
-.contact-links a:hover{background:var(--signal);color:var(--ink)}
-footer{position:relative;z-index:3;margin-top:22px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;text-transform:uppercase;font:700 9px/1.4 var(--mono);color:#8e8980}
-footer a:hover{color:var(--signal)}
-.js .reveal{opacity:0;transform:translateY(22px);transition:opacity .55s linear,transform .55s linear}
-.js .reveal.in{opacity:1;transform:none}
-@media (max-width:1100px){
-  .hero-grid{grid-template-columns:1fr;min-height:auto}.hero-visual{min-height:560px;margin-top:-80px}.hero-copy{padding-bottom:10px}.hero h1{font-size:clamp(86px,15vw,160px)}.hero-lower{position:relative;z-index:5}.visual-index{right:10px}.torn-divider{bottom:278px}.hero-side-note{display:none}
-  .about-grid,.insturix-intro,.record-heading{grid-template-columns:1fr}.about-title{min-height:auto}.phoenix-mark{position:absolute;left:auto;right:0;bottom:-80px;width:280px}.stats{grid-template-columns:repeat(2,1fr)}.stats>div:nth-child(2){border-right:0}.stats>div:nth-child(-n+2){border-bottom:1px solid var(--ink)}
-  .section-signal{grid-template-columns:1fr}.writing-heading{align-items:flex-start;flex-direction:column}.writing-list a{grid-template-columns:.35fr 1.4fr 1fr 25px}
-}
-@media (max-width:760px){
-  :root{--pad:18px}.site-header{height:68px}.menu-button{display:block}.site-nav{display:none;position:absolute;top:68px;left:0;right:0;background:var(--paper);border-bottom:2px solid var(--ink);padding:18px;flex-direction:column;align-items:stretch;gap:0}.site-nav.open{display:flex}.site-nav a{padding:16px 0;border-bottom:1px solid var(--ink)}.site-nav .nav-cta{margin-top:12px;border:0}
-  .section-paper,.section-ink,.section-signal{padding-top:72px;padding-bottom:72px}.hero{padding-top:28px;padding-bottom:55px}.hero-kicker{font-size:9px}.hero h1{font-size:clamp(70px,23vw,112px);line-height:.78}.hero-lower{grid-template-columns:1fr;margin-top:30px}.hero-lower .button{grid-column:auto}.hero-statement{font-size:17px}.hero-visual{min-height:430px;margin-top:-20px}.portrait-wrap{inset:0 -45% 0 -25%}.phoenix-back{width:100%;right:-28%;top:3%}.visual-index{display:none}.torn-divider{height:75px;bottom:655px}.hero-cards{grid-template-columns:1fr;top:10px}.hero-card{min-height:240px}.hero-side-note,.hero-location{display:none}
-  .about-title h2,.insturix h2,.record-heading h2,.backing h2,.writing-heading h2{font-size:clamp(64px,21vw,105px)}.about-copy .lede{font-size:29px}.phoenix-mark{display:none}.stats{grid-template-columns:1fr}.stats>div{border-right:0!important;border-bottom:1px solid var(--ink)!important}.stats>div:last-child{border-bottom:0!important}
-  .production-list article{grid-template-columns:42px 1fr;padding:22px 0}.production-list article p,.production-list article b{grid-column:2;text-align:left}.section-signal{display:block}.stamps{margin-top:45px}.stamps div{font-size:27px;padding:18px}.writing-list a{grid-template-columns:1fr 30px;gap:12px}.writing-list span,.writing-list p{grid-column:1}.writing-list h3{font-size:31px}.writing-list b{grid-column:2;grid-row:1/4}.contact h2{font-size:clamp(62px,18vw,88px);max-width:100%}.contact-links{grid-template-columns:1fr 1fr}.contact-links a:nth-child(2){border-right:0}.contact-links a:nth-child(-n+2){border-bottom:1px solid #57534b}.contact-phoenix{width:78vw;right:-12%;top:13%}
-}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.marquee-track{animation:none}.js .reveal{opacity:1;transform:none;transition:none}*{transition:none!important}}
-</style>
-  <script>document.documentElement.classList.add('js')</script>
-
   <link rel="canonical" href="https://nimitgotnolimit.com/">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="author" content="Nimit Jain">
-
   <meta property="og:type" content="profile">
   <meta property="og:site_name" content="Nimit Jain">
   <meta property="og:title" content="Nimit Jain, Founder &amp; CEO of Insturix">
@@ -208,17 +20,12 @@ footer a:hover{color:var(--signal)}
   <meta property="og:image:alt" content="Nimit Jain, founder and CEO of Insturix">
   <meta property="profile:first_name" content="Nimit">
   <meta property="profile:last_name" content="Jain">
-
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@nimitgotnolimit">
   <meta name="twitter:creator" content="@nimitgotnolimit">
   <meta name="twitter:title" content="Nimit Jain, Founder &amp; CEO of Insturix">
   <meta name="twitter:description" content="Founder and CEO of Insturix, a vibe production platform in Noida, India. Studying business, speaking at events and working on side projects.">
   <meta name="twitter:image" content="https://nimitgotnolimit.com/og.jpg">
-
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%230a0a09'/%3E%3Ctext x='50' y='52' font-family='Helvetica,Arial,sans-serif' font-size='64' font-weight='800' fill='%23f3efe6' text-anchor='middle' dominant-baseline='central'%3EN%3C/text%3E%3Ccircle cx='79' cy='75' r='9' fill='%23ff4b1f'/%3E%3C/svg%3E">
-  <link rel="preload" as="image" href="portrait.webp" type="image/webp">
-
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -230,7 +37,7 @@ footer a:hover{color:var(--signal)}
         "givenName": "Nimit",
         "familyName": "Jain",
         "url": "https://nimitgotnolimit.com/",
-        "image": "https://nimitgotnolimit.com/portrait.jpg",
+        "image": "https://nimitgotnolimit.com/nimit-wide.jpg",
         "jobTitle": "Founder & CEO",
         "knowsLanguage": ["English", "Hindi"],
         "email": "mailto:admin@insturix.com",
@@ -295,740 +102,375 @@ footer a:hover{color:var(--signal)}
     ]
   }
   </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..500&display=swap">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 -122 865 865'%3E%3Cg fill='%23ff4a17' fill-rule='evenodd'%3E%3Cpath d='M424.0 616.7C422.1 614.4 414.0 605.1 405.9 596.0C397.9 586.9 387.9 575.5 383.8 570.7L376.3 561.8L379.7 549.2C382.4 539.1 389.6 513.6 397.9 484.2C398.5 482.1 399.3 482.8 406.9 491.7C415.4 501.6 418.7 504.7 419.7 503.6C420.5 502.9 416.4 496.3 396.5 466.0C370.1 425.9 336.3 373.9 322.6 352.2C315.5 341.1 309.0 331.5 308.0 331.0C305.9 329.9 280.8 327.0 242.5 323.5C227.1 322.1 213.8 320.7 213.0 320.4C210.8 319.7 173.3 266.4 174.3 265.4C175.0 264.7 198.8 270.7 243.5 283.1C247.3 284.2 259.8 287.5 271.1 290.5C282.5 293.5 293.0 296.4 294.5 297.0C296.0 297.6 297.5 297.9 297.7 297.6C297.9 297.4 296.8 294.3 295.2 290.8L292.3 284.3L275.9 278.7C249.8 269.6 216.7 258.9 187.5 250.1C172.7 245.6 159.6 241.5 158.4 241.0C156.5 240.2 145.4 223.1 118.2 178.5C112.1 168.6 107.3 160.4 107.4 160.3C108.2 159.4 206.6 207.5 242.0 226.0C251.6 231.1 268.4 240.2 279.3 246.2C290.3 252.2 299.3 257.0 299.4 256.8C299.6 256.6 298.5 252.2 296.9 247.0C293.4 234.9 293.0 234.5 263.4 216.8C227.5 195.4 197.0 179.3 131.5 147.2C117.8 140.5 105.8 134.4 105.0 133.7C103.1 132.2 73.2 95.5 53.9 71.0C35.9 48.1 10.7 15.0 3.7 5.2C0.5 0.6 -0.2 -1.7 2.5 0.9C3.8 2.1 16.3 9.2 61.4 34.2C113.5 63.1 153.7 86.0 177.5 100.3C226.6 129.8 252.9 151.2 276.9 181.0C285.8 192.0 307.1 221.0 312.8 229.8C317.1 236.4 317.1 236.4 323.0 262.5C328.3 285.8 335.7 313.6 337.5 317.0C339.1 320.1 347.0 329.9 394.8 388.3L429.0 430.1L428.9 510.8C428.8 555.2 428.5 598.1 428.1 606.2L427.5 620.9L424.0 616.7Z'/%3E%3Cpath d='M436.7 605.9C436.3 598.0 436.0 555.0 436.0 510.5L436.1 429.5L449.1 414.0C456.3 405.5 468.4 390.9 476.0 381.5C483.5 372.1 493.9 359.3 499.1 353.0C522.6 324.1 526.0 319.6 528.1 314.1C531.8 304.1 538.8 278.5 543.4 257.4C546.4 244.0 548.9 235.2 550.5 232.2C551.9 229.6 558.7 219.8 565.6 210.5C601.8 161.3 628.7 136.6 680.0 105.3C698.9 93.8 747.2 65.7 768.5 53.8C772.9 51.3 787.5 43.1 801.0 35.5C841.9 12.4 864.3 0.0 864.7 0.4C865.8 1.5 840.1 35.5 797.6 89.0C783.9 106.3 770.6 123.1 768.1 126.3C763.6 132.2 763.5 132.2 726.5 150.7C644.0 192.0 582.5 226.1 574.0 235.2C572.1 237.3 565.4 255.7 566.2 256.6C566.5 256.8 572.2 253.8 578.9 250.0C596.5 239.9 635.0 220.0 681.8 196.7C717.3 179.0 757.0 160.0 758.4 160.0C758.9 160.0 718.7 225.5 711.7 236.1C708.9 240.5 708.3 240.9 699.6 243.4C685.0 247.7 614.0 270.7 582.2 281.3L573.0 284.4L570.0 290.8C568.3 294.3 567.0 297.6 567.0 298.0C567.0 298.4 568.9 298.1 571.2 297.3C573.6 296.5 580.5 294.6 586.5 293.0C606.4 287.8 616.1 285.2 651.5 275.7C693.9 264.3 693.5 264.4 692.4 266.1C691.7 267.4 681.7 281.5 662.7 308.3C658.8 313.7 654.8 318.8 653.6 319.5C652.3 320.3 642.7 321.6 628.0 322.9C579.1 327.3 560.4 329.1 558.0 329.6C556.1 330.0 553.4 333.5 546.1 345.3C540.9 353.7 534.8 363.4 532.5 367.0C530.1 370.6 523.3 381.1 517.3 390.5C511.3 399.9 497.8 420.6 487.5 436.5C457.6 482.5 446.0 501.2 446.0 503.4C446.0 505.1 446.9 504.5 450.5 500.5C453.0 497.8 457.3 492.5 460.2 488.8C463.0 485.1 465.5 482.1 465.6 482.3C466.0 482.7 481.1 535.9 484.6 549.4L487.9 562.3L474.8 577.4C467.5 585.7 457.0 597.7 451.4 604.0C445.8 610.3 440.3 616.6 439.3 617.9L437.3 620.3L436.7 605.9Z'/%3E%3Cpath d='M356.4 539.1C351.5 533.0 347.5 527.6 347.5 527.2C347.5 525.5 374.4 462.0 375.1 462.0C376.1 462.0 391.0 472.3 391.0 473.0C391.0 473.3 385.2 490.8 378.2 511.9L365.4 550.4L356.4 539.1Z'/%3E%3Cpath d='M498.5 548.1C497.2 545.8 473.0 476.0 473.0 474.2C473.0 472.7 489.2 461.8 490.0 462.7C491.0 463.7 513.1 515.5 515.6 522.7L517.5 528.0L513.9 531.7C512.0 533.8 508.2 538.2 505.5 541.5C502.8 544.8 500.3 547.9 499.9 548.3C499.5 548.8 498.9 548.7 498.5 548.1Z'/%3E%3Cpath d='M373.9 448.7C372.5 447.5 361.5 438.9 349.5 429.5C314.6 402.4 247.9 349.2 240.5 342.6C236.7 339.2 236.6 339.1 239.0 339.0C241.6 339.0 262.3 341.6 287.0 345.1C298.0 346.6 301.9 347.5 303.0 348.9C314.0 362.2 375.2 445.8 376.6 449.5C377.4 451.5 377.0 451.4 373.9 448.7Z'/%3E%3Cpath d='M488.0 449.6C488.0 447.1 549.5 363.9 560.7 351.2C563.9 347.5 563.9 347.5 606.0 342.0C615.1 340.8 624.4 339.5 626.8 339.1C629.1 338.6 631.0 338.4 631.0 338.5C631.0 338.7 626.5 342.4 620.9 346.7C615.4 351.0 591.0 370.4 566.7 389.8C522.9 424.9 490.4 450.0 488.8 450.0C488.4 450.0 488.0 449.8 488.0 449.6Z'/%3E%3Cpath d='M409.0 390.8C396.6 374.3 386.1 360.0 385.6 359.0C385.0 357.7 387.2 349.6 392.8 331.8C402.4 301.6 405.0 292.8 405.0 290.7C405.0 289.4 403.5 289.0 396.8 288.8L388.6 288.5L395.1 282.4C422.4 256.4 426.8 253.5 439.0 253.5C445.1 253.5 447.5 254.0 451.8 256.1C456.7 258.5 457.4 258.6 460.8 257.4C466.1 255.5 473.8 255.7 478.6 257.9C482.1 259.5 490.0 267.2 490.0 269.1C490.0 269.5 487.5 270.1 484.4 270.5C476.9 271.4 467.4 276.5 463.5 281.6C461.8 283.8 459.8 288.2 459.1 291.3L457.7 296.9L463.9 314.2C467.4 323.7 472.4 338.1 475.2 346.1L480.2 360.7L466.2 378.6C458.5 388.4 448.0 401.9 442.8 408.4C437.7 415.0 433.1 420.5 432.5 420.6C431.9 420.8 421.4 407.4 409.0 390.8Z'/%3E%3Cpath d='M444.2 269.7C445.8 269.1 447.0 268.2 447.0 267.9C447.0 266.7 441.8 265.0 438.0 265.0C434.2 265.0 427.0 267.7 427.0 269.0C427.0 270.2 435.3 271.9 438.5 271.4C440.1 271.2 442.7 270.4 444.2 269.7Z'/%3E%3C/g%3E%3C/svg%3E">
+  <link rel="preload" as="image" href="nimit-wide.webp" type="image/webp" media="(min-width: 761px)">
+  <link rel="preload" as="image" href="nimit-tall.webp" type="image/webp" media="(max-width: 760px)">
+  <style>
+:root{
+  --page:#fff;
+  --ink:#1a1714;
+  --ink-2:#5b544d;
+  --ink-3:#766e66;
+  --line:rgba(26,23,20,.13);
+  --ember:#ff4a17;
+  --room:#181412;
+  --room-ink:#f3eee8;
+  --room-2:#b5aca2;
+  --room-line:rgba(243,238,232,.13);
+  --past:#6f665d;
+  --live:#d8d0c6;
+  --edge:32px;
+  --max:1680px;
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--page);color:var(--ink);font:400 18px/1.55 "Schibsted Grotesk","Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,dl,dd,ul{margin:0;padding:0}
+ul{list-style:none}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration-line:underline;text-decoration-thickness:1px;text-underline-offset:4px;text-decoration-color:var(--ink-3);transition:text-decoration-color .15s var(--ease)}
+a:hover{text-decoration-color:currentColor}
+:focus-visible{outline:2px solid var(--ember);outline-offset:4px;border-radius:2px}
+section{scroll-margin-top:24px}
+.wrap{max-width:var(--max);margin-inline:auto;padding-inline:var(--edge)}
+
+/* top */
+.top{display:flex;align-items:center;justify-content:space-between;height:72px;font-size:16px}
+.top a{text-decoration:none}
+.me{display:flex;align-items:center;gap:12px;font-weight:500}
+.me svg{width:36px;height:auto;color:var(--ember)}
+.top nav{display:flex;gap:28px}
+.top nav a{padding-block:8px;color:var(--ink-2);transition:color .15s var(--ease)}
+.top nav a:hover{color:var(--ink)}
+
+/* hero: the name line is sized from its own width, so it always runs edge to edge */
+.fit{container-type:inline-size;padding-top:8px}
+h1{font-weight:500;font-size:13.9vw;font-size:14.15cqw;line-height:.98;letter-spacing:-.045em;margin-left:-.045em;white-space:nowrap}
+.intro{padding-block:40px 40px}
+.intro p{max-width:33em;font-size:20px;line-height:1.5}
+.photo{display:block;max-width:var(--max);margin-inline:auto}
+.photo img{width:100%;height:auto}
+
+/* sections */
+.split{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);column-gap:32px;padding-block:128px 0}
+h2{font-weight:500;font-size:40px;line-height:1.1;letter-spacing:-.025em;text-wrap:balance}
+@media (min-width:1101px){.split>h2,.split>.stick{position:sticky;top:32px;align-self:start}}
+.prose{max-width:46rem}
+.prose p+p{margin-top:20px}
+.prose p{color:var(--ink-2)}
+.prose .lead{font-size:28px;line-height:1.36;letter-spacing:-.012em;color:var(--ink)}
+.facts{margin-top:48px;border-top:1px solid var(--line)}
+.facts div{display:grid;grid-template-columns:176px minmax(0,1fr);gap:24px;padding-block:16px;border-bottom:1px solid var(--line)}
+.facts dt{color:var(--ink-3)}
+.facts dd{max-width:38rem}
+/* about: a loose grid, so it does not read as the same table as Insturix */
+.about .facts{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px 32px;margin-top:72px;border:0}
+.about .facts div{display:block;padding:16px 0 0;border:0;border-top:1px solid var(--line)}
+.about .facts dd{margin-top:4px;font-size:20px;line-height:1.45;max-width:20em;text-wrap:balance}
+.ilogo{width:176px;height:176px;margin:40px 0 0 -8px}
+
+/* timeline */
+.time{--left:max(var(--edge),calc((100vw - var(--max))/2 + var(--edge)));--who:360px;margin-top:128px;padding:96px 0 104px var(--left);background:var(--room);color:var(--room-ink);overflow:hidden}
+.timehead{display:grid;grid-template-columns:var(--who) minmax(0,1fr);align-items:end;gap:32px;padding-right:var(--edge)}
+.timehead h2{max-width:8em}
+.timehead p{max-width:28em;color:var(--room-2)}
+.chart{position:relative;margin-top:56px;padding-top:40px}
+.axis{position:absolute;inset:0 0 0 calc(var(--who) + 32px);pointer-events:none}
+.axis i,.axis b{position:absolute;top:0;bottom:0;left:calc(var(--m)/63*100%);border-left:1px solid var(--room-line)}
+.axis i{padding-left:8px;font-style:normal;font-size:14px;line-height:20px;color:var(--room-2)}
+.axis b{top:40px;border-left:1px dashed rgba(243,238,232,.5)}
+details{position:relative;border-top:1px solid var(--room-line)}
+details:last-child{border-bottom:1px solid var(--room-line)}
+summary{display:grid;grid-template-columns:var(--who) minmax(0,1fr);gap:32px;align-items:center;min-height:80px;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:hover strong{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+summary:focus-visible{outline-offset:-2px}
+.who{display:block;padding-block:14px;padding-left:28px;position:relative}
+.who::before{content:"";position:absolute;left:3px;top:24px;width:7px;height:7px;border:solid var(--room-2);border-width:0 1.5px 1.5px 0;transform:rotate(-45deg);transition:transform .18s var(--ease)}
+details[open] .who::before{transform:rotate(45deg)}
+.who strong{display:block;font-weight:500;font-size:20px;line-height:28px}
+.who em{display:block;font-style:normal;font-size:16px;line-height:24px;color:var(--room-2)}
+.track{position:relative;display:block;height:32px}
+.track u{position:absolute;top:0;bottom:0;left:calc(var(--s)/63*100%);width:calc((var(--e) - var(--s))/63*100%);background:var(--past);border-radius:3px;text-decoration:none;transform-origin:0 50%}
+.track .live{background:var(--live)}
+.track .open{background:var(--ember);border-radius:3px 0 0 3px}
+.track time{font-size:16px;line-height:32px;white-space:nowrap}
+.track u time{position:absolute;left:12px;color:var(--ink);font-weight:500}
+.track>time{position:absolute;left:calc(var(--at)/63*100% + 6px);padding-inline:6px;background:var(--room);color:var(--room-2)}
+.track>.before{left:auto;right:calc((63 - var(--at))/63*100% + 6px)}
+details ul{position:relative;padding:4px var(--edge) 32px calc(var(--who) + 32px);background:var(--room)}
+details li{max-width:38rem;color:var(--room-ink)}
+details li+li{margin-top:8px}
+.grow .track u{transform:scaleX(0)}
+.grow.in .track u{transform:none;transition:transform .5s var(--ease)}
+.grow.in details:nth-of-type(2) u{transition-delay:.05s}
+.grow.in details:nth-of-type(3) u{transition-delay:.1s}
+.grow.in details:nth-of-type(4) u{transition-delay:.15s}
+.grow.in details:nth-of-type(5) u{transition-delay:.2s}
+.grow.in details:nth-of-type(n+6) u{transition-delay:.25s}
+
+/* after hours */
+.projects article{padding-block:32px;border-bottom:1px solid var(--line)}
+.projects article:first-child{padding-top:0}
+.projects article:last-child{border-bottom:0;padding-bottom:0}
+h3{font-weight:500;font-size:28px;line-height:36px;letter-spacing:-.015em}
+.projects p{max-width:42rem;margin-top:8px;color:var(--ink-2)}
+
+/* contact */
+.mail{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px}
+.mail a{font-size:40px;line-height:48px;letter-spacing:-.025em;font-weight:500;text-underline-offset:8px}
+.mail button{height:36px;padding:0 14px;border:1px solid var(--line);border-radius:8px;background:none;color:var(--ink-2);font:inherit;font-size:16px;cursor:pointer;transition:background-color .15s var(--ease),color .15s var(--ease),transform .12s var(--ease)}
+.mail button:hover{background:#f4f2f0;color:var(--ink)}
+.mail button:active{transform:scale(.98)}
+.links{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:28px}
+footer{display:flex;justify-content:space-between;gap:16px;margin-top:128px;padding-block:24px 32px;font-size:16px;color:var(--ink-3)}
+
+@media (max-width:1100px){
+  .split{grid-template-columns:minmax(0,1fr);row-gap:32px;padding-top:96px}
+  .ilogo{display:none}
+  .time{--who:264px;margin-top:96px;padding-block:80px}
+  .timehead{grid-template-columns:minmax(0,1fr);gap:16px}
+  .timehead h2{max-width:none}
+}
+@media (max-width:760px){
+  :root{--edge:20px}
+  body{font-size:17px}
+  .top{height:auto;flex-direction:column;align-items:stretch;gap:4px;padding-top:16px}
+  .top nav{justify-content:space-between;gap:8px;font-size:15px}
+  .fit{padding-top:20px}
+  h1{font-size:26vw;font-size:25.8cqw;line-height:.92}
+  h1 span{display:block}
+  .intro{padding-block:24px 28px}
+  .intro p{font-size:18px}
+  .split{padding-top:80px;row-gap:24px}
+  h2{font-size:32px}
+  .prose .lead{font-size:22px}
+  .facts{margin-top:32px}
+  .about .facts{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 20px;margin-top:16px}
+  .about .facts div{padding-top:12px}
+  .about .facts dd{font-size:17px}
+  .facts div{grid-template-columns:minmax(0,1fr);gap:0;padding-block:12px}
+  .time{margin-top:80px;padding-block:64px}
+  .chart{margin-top:36px}
+  .axis{left:0}
+  .axis i{font-size:13px;padding-left:5px}
+  summary{grid-template-columns:minmax(0,1fr);gap:0;padding-bottom:18px}
+  .who{padding-block:14px 8px;background:var(--room);justify-self:start;padding-right:12px}
+  .track{width:100%;height:28px}
+  .track time{font-size:14px;line-height:28px}
+  .track u time{left:8px}
+  details ul{padding:4px var(--edge) 24px 0}
+  h3{font-size:24px;line-height:32px}
+  .mail a{font-size:28px;line-height:40px}
+  footer{margin-top:80px}
+}
+@media (max-width:359px){.top nav{font-size:13px;gap:4px}}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{transition:none!important}
+  .grow .track u{transform:none}
+}
+  </style>
 </head>
 <body>
-  <div class="progress" aria-hidden="true"><span></span></div>
+<header class="top wrap">
+  <a class="me" href="#top"><svg viewBox="0 0 865 621" aria-hidden="true"><g fill="currentColor" fill-rule="evenodd"><path d="M424.0 616.7C422.1 614.4 414.0 605.1 405.9 596.0C397.9 586.9 387.9 575.5 383.8 570.7L376.3 561.8L379.7 549.2C382.4 539.1 389.6 513.6 397.9 484.2C398.5 482.1 399.3 482.8 406.9 491.7C415.4 501.6 418.7 504.7 419.7 503.6C420.5 502.9 416.4 496.3 396.5 466.0C370.1 425.9 336.3 373.9 322.6 352.2C315.5 341.1 309.0 331.5 308.0 331.0C305.9 329.9 280.8 327.0 242.5 323.5C227.1 322.1 213.8 320.7 213.0 320.4C210.8 319.7 173.3 266.4 174.3 265.4C175.0 264.7 198.8 270.7 243.5 283.1C247.3 284.2 259.8 287.5 271.1 290.5C282.5 293.5 293.0 296.4 294.5 297.0C296.0 297.6 297.5 297.9 297.7 297.6C297.9 297.4 296.8 294.3 295.2 290.8L292.3 284.3L275.9 278.7C249.8 269.6 216.7 258.9 187.5 250.1C172.7 245.6 159.6 241.5 158.4 241.0C156.5 240.2 145.4 223.1 118.2 178.5C112.1 168.6 107.3 160.4 107.4 160.3C108.2 159.4 206.6 207.5 242.0 226.0C251.6 231.1 268.4 240.2 279.3 246.2C290.3 252.2 299.3 257.0 299.4 256.8C299.6 256.6 298.5 252.2 296.9 247.0C293.4 234.9 293.0 234.5 263.4 216.8C227.5 195.4 197.0 179.3 131.5 147.2C117.8 140.5 105.8 134.4 105.0 133.7C103.1 132.2 73.2 95.5 53.9 71.0C35.9 48.1 10.7 15.0 3.7 5.2C0.5 0.6 -0.2 -1.7 2.5 0.9C3.8 2.1 16.3 9.2 61.4 34.2C113.5 63.1 153.7 86.0 177.5 100.3C226.6 129.8 252.9 151.2 276.9 181.0C285.8 192.0 307.1 221.0 312.8 229.8C317.1 236.4 317.1 236.4 323.0 262.5C328.3 285.8 335.7 313.6 337.5 317.0C339.1 320.1 347.0 329.9 394.8 388.3L429.0 430.1L428.9 510.8C428.8 555.2 428.5 598.1 428.1 606.2L427.5 620.9L424.0 616.7Z"/><path d="M436.7 605.9C436.3 598.0 436.0 555.0 436.0 510.5L436.1 429.5L449.1 414.0C456.3 405.5 468.4 390.9 476.0 381.5C483.5 372.1 493.9 359.3 499.1 353.0C522.6 324.1 526.0 319.6 528.1 314.1C531.8 304.1 538.8 278.5 543.4 257.4C546.4 244.0 548.9 235.2 550.5 232.2C551.9 229.6 558.7 219.8 565.6 210.5C601.8 161.3 628.7 136.6 680.0 105.3C698.9 93.8 747.2 65.7 768.5 53.8C772.9 51.3 787.5 43.1 801.0 35.5C841.9 12.4 864.3 0.0 864.7 0.4C865.8 1.5 840.1 35.5 797.6 89.0C783.9 106.3 770.6 123.1 768.1 126.3C763.6 132.2 763.5 132.2 726.5 150.7C644.0 192.0 582.5 226.1 574.0 235.2C572.1 237.3 565.4 255.7 566.2 256.6C566.5 256.8 572.2 253.8 578.9 250.0C596.5 239.9 635.0 220.0 681.8 196.7C717.3 179.0 757.0 160.0 758.4 160.0C758.9 160.0 718.7 225.5 711.7 236.1C708.9 240.5 708.3 240.9 699.6 243.4C685.0 247.7 614.0 270.7 582.2 281.3L573.0 284.4L570.0 290.8C568.3 294.3 567.0 297.6 567.0 298.0C567.0 298.4 568.9 298.1 571.2 297.3C573.6 296.5 580.5 294.6 586.5 293.0C606.4 287.8 616.1 285.2 651.5 275.7C693.9 264.3 693.5 264.4 692.4 266.1C691.7 267.4 681.7 281.5 662.7 308.3C658.8 313.7 654.8 318.8 653.6 319.5C652.3 320.3 642.7 321.6 628.0 322.9C579.1 327.3 560.4 329.1 558.0 329.6C556.1 330.0 553.4 333.5 546.1 345.3C540.9 353.7 534.8 363.4 532.5 367.0C530.1 370.6 523.3 381.1 517.3 390.5C511.3 399.9 497.8 420.6 487.5 436.5C457.6 482.5 446.0 501.2 446.0 503.4C446.0 505.1 446.9 504.5 450.5 500.5C453.0 497.8 457.3 492.5 460.2 488.8C463.0 485.1 465.5 482.1 465.6 482.3C466.0 482.7 481.1 535.9 484.6 549.4L487.9 562.3L474.8 577.4C467.5 585.7 457.0 597.7 451.4 604.0C445.8 610.3 440.3 616.6 439.3 617.9L437.3 620.3L436.7 605.9Z"/><path d="M356.4 539.1C351.5 533.0 347.5 527.6 347.5 527.2C347.5 525.5 374.4 462.0 375.1 462.0C376.1 462.0 391.0 472.3 391.0 473.0C391.0 473.3 385.2 490.8 378.2 511.9L365.4 550.4L356.4 539.1Z"/><path d="M498.5 548.1C497.2 545.8 473.0 476.0 473.0 474.2C473.0 472.7 489.2 461.8 490.0 462.7C491.0 463.7 513.1 515.5 515.6 522.7L517.5 528.0L513.9 531.7C512.0 533.8 508.2 538.2 505.5 541.5C502.8 544.8 500.3 547.9 499.9 548.3C499.5 548.8 498.9 548.7 498.5 548.1Z"/><path d="M373.9 448.7C372.5 447.5 361.5 438.9 349.5 429.5C314.6 402.4 247.9 349.2 240.5 342.6C236.7 339.2 236.6 339.1 239.0 339.0C241.6 339.0 262.3 341.6 287.0 345.1C298.0 346.6 301.9 347.5 303.0 348.9C314.0 362.2 375.2 445.8 376.6 449.5C377.4 451.5 377.0 451.4 373.9 448.7Z"/><path d="M488.0 449.6C488.0 447.1 549.5 363.9 560.7 351.2C563.9 347.5 563.9 347.5 606.0 342.0C615.1 340.8 624.4 339.5 626.8 339.1C629.1 338.6 631.0 338.4 631.0 338.5C631.0 338.7 626.5 342.4 620.9 346.7C615.4 351.0 591.0 370.4 566.7 389.8C522.9 424.9 490.4 450.0 488.8 450.0C488.4 450.0 488.0 449.8 488.0 449.6Z"/><path d="M409.0 390.8C396.6 374.3 386.1 360.0 385.6 359.0C385.0 357.7 387.2 349.6 392.8 331.8C402.4 301.6 405.0 292.8 405.0 290.7C405.0 289.4 403.5 289.0 396.8 288.8L388.6 288.5L395.1 282.4C422.4 256.4 426.8 253.5 439.0 253.5C445.1 253.5 447.5 254.0 451.8 256.1C456.7 258.5 457.4 258.6 460.8 257.4C466.1 255.5 473.8 255.7 478.6 257.9C482.1 259.5 490.0 267.2 490.0 269.1C490.0 269.5 487.5 270.1 484.4 270.5C476.9 271.4 467.4 276.5 463.5 281.6C461.8 283.8 459.8 288.2 459.1 291.3L457.7 296.9L463.9 314.2C467.4 323.7 472.4 338.1 475.2 346.1L480.2 360.7L466.2 378.6C458.5 388.4 448.0 401.9 442.8 408.4C437.7 415.0 433.1 420.5 432.5 420.6C431.9 420.8 421.4 407.4 409.0 390.8Z"/><path d="M444.2 269.7C445.8 269.1 447.0 268.2 447.0 267.9C447.0 266.7 441.8 265.0 438.0 265.0C434.2 265.0 427.0 267.7 427.0 269.0C427.0 270.2 435.3 271.9 438.5 271.4C440.1 271.2 442.7 270.4 444.2 269.7Z"/></g></svg><span>Nimit Jain</span></a>
+  <nav aria-label="Sections">
+    <a href="#about">About</a>
+    <a href="#insturix">Insturix</a>
+    <a href="#background">Background</a>
+    <a href="#afterhours">After hours</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
 
-  <header class="site-header" id="top">
-    <a class="wordmark" href="#top" aria-label="Nimit Jain home">nimitgotnolimit.com</a>
-    <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
-    <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
-      <a href="#about">About</a>
-      <a href="#insturix">Insturix</a>
-      <a href="#background">Background</a>
-      <a href="#afterhours">After hours</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
+<main id="top">
+  <section class="hero" aria-labelledby="h1">
+    <div class="wrap fit"><h1 id="h1"><span>Nimit got</span> <span>no limit</span></h1></div>
+    <div class="wrap intro">
+      <p>I’m Nimit Jain. I live in Noida, India, and run Insturix, a vibe production platform. I also study business and speak at events.</p>
+    </div>
+    <picture class="photo">
+      <source media="(max-width: 760px)" srcset="nimit-tall.webp" type="image/webp">
+      <source srcset="nimit-wide.webp" type="image/webp">
+      <img src="nimit-wide.jpg" width="1672" height="941" alt="Nimit Jain in a black suit, standing in an office with warm lamp light" fetchpriority="high">
+    </picture>
+  </section>
 
-  <main>
-    <section class="hero section-paper" aria-labelledby="hero-title">
-      <div class="hero-kicker reveal">Founder &amp; CEO, Insturix. Noida. Building since May 2025.</div>
-
-      <div class="hero-grid">
-        <div class="hero-copy">
-          <h1 id="hero-title" class="reveal">
-            <span>Nimit</span>
-            <span>got no</span>
-            <span>limit</span>
-          </h1>
-
-          <div class="hero-lower reveal">
-            <p class="hero-statement">Founder and CEO of Insturix, a vibe production platform in Noida. Also studying business, speaking at events and working on a few side projects.</p>
-            <div class="identity">
-              <strong>Nimit Jain</strong>
-              <span>Founder &amp; CEO, Insturix</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="hero-visual reveal" aria-label="Portrait of Nimit Jain with a geometric phoenix">
-          <div class="orbit orbit-a"></div>
-          <div class="orbit orbit-b"></div>
-          <svg class="phoenix phoenix-back" viewBox="0 0 865 621" role="img" aria-label="Geometric phoenix emblem"><g fill="currentColor" fill-rule="evenodd"><path d="M424.0 616.7C422.1 614.4 414.0 605.1 405.9 596.0C397.9 586.9 387.9 575.5 383.8 570.7L376.3 561.8L379.7 549.2C382.4 539.1 389.6 513.6 397.9 484.2C398.5 482.1 399.3 482.8 406.9 491.7C415.4 501.6 418.7 504.7 419.7 503.6C420.5 502.9 416.4 496.3 396.5 466.0C370.1 425.9 336.3 373.9 322.6 352.2C315.5 341.1 309.0 331.5 308.0 331.0C305.9 329.9 280.8 327.0 242.5 323.5C227.1 322.1 213.8 320.7 213.0 320.4C210.8 319.7 173.3 266.4 174.3 265.4C175.0 264.7 198.8 270.7 243.5 283.1C247.3 284.2 259.8 287.5 271.1 290.5C282.5 293.5 293.0 296.4 294.5 297.0C296.0 297.6 297.5 297.9 297.7 297.6C297.9 297.4 296.8 294.3 295.2 290.8L292.3 284.3L275.9 278.7C249.8 269.6 216.7 258.9 187.5 250.1C172.7 245.6 159.6 241.5 158.4 241.0C156.5 240.2 145.4 223.1 118.2 178.5C112.1 168.6 107.3 160.4 107.4 160.3C108.2 159.4 206.6 207.5 242.0 226.0C251.6 231.1 268.4 240.2 279.3 246.2C290.3 252.2 299.3 257.0 299.4 256.8C299.6 256.6 298.5 252.2 296.9 247.0C293.4 234.9 293.0 234.5 263.4 216.8C227.5 195.4 197.0 179.3 131.5 147.2C117.8 140.5 105.8 134.4 105.0 133.7C103.1 132.2 73.2 95.5 53.9 71.0C35.9 48.1 10.7 15.0 3.7 5.2C0.5 0.6 -0.2 -1.7 2.5 0.9C3.8 2.1 16.3 9.2 61.4 34.2C113.5 63.1 153.7 86.0 177.5 100.3C226.6 129.8 252.9 151.2 276.9 181.0C285.8 192.0 307.1 221.0 312.8 229.8C317.1 236.4 317.1 236.4 323.0 262.5C328.3 285.8 335.7 313.6 337.5 317.0C339.1 320.1 347.0 329.9 394.8 388.3L429.0 430.1L428.9 510.8C428.8 555.2 428.5 598.1 428.1 606.2L427.5 620.9L424.0 616.7Z"/><path d="M436.7 605.9C436.3 598.0 436.0 555.0 436.0 510.5L436.1 429.5L449.1 414.0C456.3 405.5 468.4 390.9 476.0 381.5C483.5 372.1 493.9 359.3 499.1 353.0C522.6 324.1 526.0 319.6 528.1 314.1C531.8 304.1 538.8 278.5 543.4 257.4C546.4 244.0 548.9 235.2 550.5 232.2C551.9 229.6 558.7 219.8 565.6 210.5C601.8 161.3 628.7 136.6 680.0 105.3C698.9 93.8 747.2 65.7 768.5 53.8C772.9 51.3 787.5 43.1 801.0 35.5C841.9 12.4 864.3 0.0 864.7 0.4C865.8 1.5 840.1 35.5 797.6 89.0C783.9 106.3 770.6 123.1 768.1 126.3C763.6 132.2 763.5 132.2 726.5 150.7C644.0 192.0 582.5 226.1 574.0 235.2C572.1 237.3 565.4 255.7 566.2 256.6C566.5 256.8 572.2 253.8 578.9 250.0C596.5 239.9 635.0 220.0 681.8 196.7C717.3 179.0 757.0 160.0 758.4 160.0C758.9 160.0 718.7 225.5 711.7 236.1C708.9 240.5 708.3 240.9 699.6 243.4C685.0 247.7 614.0 270.7 582.2 281.3L573.0 284.4L570.0 290.8C568.3 294.3 567.0 297.6 567.0 298.0C567.0 298.4 568.9 298.1 571.2 297.3C573.6 296.5 580.5 294.6 586.5 293.0C606.4 287.8 616.1 285.2 651.5 275.7C693.9 264.3 693.5 264.4 692.4 266.1C691.7 267.4 681.7 281.5 662.7 308.3C658.8 313.7 654.8 318.8 653.6 319.5C652.3 320.3 642.7 321.6 628.0 322.9C579.1 327.3 560.4 329.1 558.0 329.6C556.1 330.0 553.4 333.5 546.1 345.3C540.9 353.7 534.8 363.4 532.5 367.0C530.1 370.6 523.3 381.1 517.3 390.5C511.3 399.9 497.8 420.6 487.5 436.5C457.6 482.5 446.0 501.2 446.0 503.4C446.0 505.1 446.9 504.5 450.5 500.5C453.0 497.8 457.3 492.5 460.2 488.8C463.0 485.1 465.5 482.1 465.6 482.3C466.0 482.7 481.1 535.9 484.6 549.4L487.9 562.3L474.8 577.4C467.5 585.7 457.0 597.7 451.4 604.0C445.8 610.3 440.3 616.6 439.3 617.9L437.3 620.3L436.7 605.9Z"/><path d="M356.4 539.1C351.5 533.0 347.5 527.6 347.5 527.2C347.5 525.5 374.4 462.0 375.1 462.0C376.1 462.0 391.0 472.3 391.0 473.0C391.0 473.3 385.2 490.8 378.2 511.9L365.4 550.4L356.4 539.1Z"/><path d="M498.5 548.1C497.2 545.8 473.0 476.0 473.0 474.2C473.0 472.7 489.2 461.8 490.0 462.7C491.0 463.7 513.1 515.5 515.6 522.7L517.5 528.0L513.9 531.7C512.0 533.8 508.2 538.2 505.5 541.5C502.8 544.8 500.3 547.9 499.9 548.3C499.5 548.8 498.9 548.7 498.5 548.1Z"/><path d="M373.9 448.7C372.5 447.5 361.5 438.9 349.5 429.5C314.6 402.4 247.9 349.2 240.5 342.6C236.7 339.2 236.6 339.1 239.0 339.0C241.6 339.0 262.3 341.6 287.0 345.1C298.0 346.6 301.9 347.5 303.0 348.9C314.0 362.2 375.2 445.8 376.6 449.5C377.4 451.5 377.0 451.4 373.9 448.7Z"/><path d="M488.0 449.6C488.0 447.1 549.5 363.9 560.7 351.2C563.9 347.5 563.9 347.5 606.0 342.0C615.1 340.8 624.4 339.5 626.8 339.1C629.1 338.6 631.0 338.4 631.0 338.5C631.0 338.7 626.5 342.4 620.9 346.7C615.4 351.0 591.0 370.4 566.7 389.8C522.9 424.9 490.4 450.0 488.8 450.0C488.4 450.0 488.0 449.8 488.0 449.6Z"/><path d="M409.0 390.8C396.6 374.3 386.1 360.0 385.6 359.0C385.0 357.7 387.2 349.6 392.8 331.8C402.4 301.6 405.0 292.8 405.0 290.7C405.0 289.4 403.5 289.0 396.8 288.8L388.6 288.5L395.1 282.4C422.4 256.4 426.8 253.5 439.0 253.5C445.1 253.5 447.5 254.0 451.8 256.1C456.7 258.5 457.4 258.6 460.8 257.4C466.1 255.5 473.8 255.7 478.6 257.9C482.1 259.5 490.0 267.2 490.0 269.1C490.0 269.5 487.5 270.1 484.4 270.5C476.9 271.4 467.4 276.5 463.5 281.6C461.8 283.8 459.8 288.2 459.1 291.3L457.7 296.9L463.9 314.2C467.4 323.7 472.4 338.1 475.2 346.1L480.2 360.7L466.2 378.6C458.5 388.4 448.0 401.9 442.8 408.4C437.7 415.0 433.1 420.5 432.5 420.6C431.9 420.8 421.4 407.4 409.0 390.8Z"/><path d="M444.2 269.7C445.8 269.1 447.0 268.2 447.0 267.9C447.0 266.7 441.8 265.0 438.0 265.0C434.2 265.0 427.0 267.7 427.0 269.0C427.0 270.2 435.3 271.9 438.5 271.4C440.1 271.2 442.7 270.4 444.2 269.7Z"/></g></svg>
-          <div class="portrait-wrap">
-            <picture><source srcset="portrait.webp" type="image/webp"><img src="portrait.jpg" alt="Nimit Jain, founder and CEO of Insturix, in a black suit" width="1400" height="788" fetchpriority="high" decoding="async"></picture>
-          </div>
-          <div class="visual-index">
-            <span>Founder<br>Speaker<br>Student</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="torn-divider" aria-hidden="true"></div>
-
-      <div class="hero-cards reveal">
-        <a class="hero-card light" href="#insturix">
-          <span class="card-no">01</span>
-          <span class="card-arrow">↗</span>
-          <h2>Insturix</h2>
-          <p>The vibe production platform I started in 2025.</p>
-          <div class="mini-graphic contour"></div>
-          <strong>About the company</strong>
-        </a>
-        <a class="hero-card dark" href="#background">
-          <span class="card-no">02</span>
-          <span class="card-arrow">↗</span>
-          <h2>Background</h2>
-          <p>Roles, events and teams since 2022.</p>
-          <div class="mini-graphic staircase"><i></i><i></i><i></i><i></i></div>
-          <strong>The timeline</strong>
-        </a>
-        <a class="hero-card light" href="#afterhours">
-          <span class="card-no">03</span>
-          <span class="card-arrow">↗</span>
-          <h2>After hours</h2>
-          <p>Automated GTM, quant trading and machine reasoning, plus sales and marketing on the side.</p>
-          <div class="mini-graphic solar"><i></i></div>
-          <strong>Projects and interests</strong>
-        </a>
-      </div>
-
-      <aside class="hero-side-note">Founded May 2025.<br>Still early.</aside>
-      <aside class="hero-location">Noida, Delhi NCR<br><span>Building from India</span></aside>
-    </section>
-
-    <div class="marquee" aria-hidden="true">
-      <div class="marquee-track">
-        <div class="marquee-group"><span>NO LIMIT</span><i>✦</i><span>BUILD</span><i>✦</i><span>LEARN</span><i>✦</i><span>SHIP</span><i>✦</i><span>REPEAT</span><i>✦</i><span>NO LIMIT</span><i>✦</i><span>BUILD</span><i>✦</i><span>LEARN</span><i>✦</i><span>SHIP</span><i>✦</i><span>REPEAT</span><i>✦</i><span>NO LIMIT</span><i>✦</i><span>BUILD</span><i>✦</i><span>LEARN</span><i>✦</i><span>SHIP</span><i>✦</i><span>REPEAT</span><i>✦</i><span>NO LIMIT</span><i>✦</i><span>BUILD</span><i>✦</i><span>LEARN</span><i>✦</i><span>SHIP</span><i>✦</i><span>REPEAT</span><i>✦</i><span>NO LIMIT</span><i>✦</i><span>BUILD</span><i>✦</i><span>LEARN</span><i>✦</i><span>SHIP</span><i>✦</i><span>REPEAT</span><i>✦</i><span>NO LIMIT</span><i>✦</i><span>BUILD</span><i>✦</i><span>LEARN</span><i>✦</i><span>SHIP</span><i>✦</i><span>REPEAT</span><i>✦</i><span>NO LIMIT</span><i>✦</i><span>BUILD</span><i>✦</i><span>LEARN</span><i>✦</i><span>SHIP</span><i>✦</i><span>REPEAT</span><i>✦</i><span>NO LIMIT</span><i>✦</i><span>BUILD</span><i>✦</i><span>LEARN</span><i>✦</i><span>SHIP</span><i>✦</i><span>REPEAT</span><i>✦</i><span>NO LIMIT</span><i>✦</i><span>BUILD</span><i>✦</i><span>LEARN</span><i>✦</i><span>SHIP</span><i>✦</i><span>REPEAT</span><i>✦</i><span>NO LIMIT</span><i>✦</i><span>BUILD</span><i>✦</i><span>LEARN</span><i>✦</i><span>SHIP</span><i>✦</i><span>REPEAT</span><i>✦</i></div>
-        <div class="marquee-group"><span>NO LIMIT</span><i>✦</i><span>BUILD</span><i>✦</i><span>LEARN</span><i>✦</i><span>SHIP</span><i>✦</i><span>REPEAT</span><i>✦</i><span>NO LIMIT</span><i>✦</i><span>BUILD</span><i>✦</i><span>LEARN</span><i>✦</i><span>SHIP</span><i>✦</i><span>REPEAT</span><i>✦</i><span>NO LIMIT</span><i>✦</i><span>BUILD</span><i>✦</i><span>LEARN</span><i>✦</i><span>SHIP</span><i>✦</i><span>REPEAT</span><i>✦</i><span>NO LIMIT</span><i>✦</i><span>BUILD</span><i>✦</i><span>LEARN</span><i>✦</i><span>SHIP</span><i>✦</i><span>REPEAT</span><i>✦</i><span>NO LIMIT</span><i>✦</i><span>BUILD</span><i>✦</i><span>LEARN</span><i>✦</i><span>SHIP</span><i>✦</i><span>REPEAT</span><i>✦</i><span>NO LIMIT</span><i>✦</i><span>BUILD</span><i>✦</i><span>LEARN</span><i>✦</i><span>SHIP</span><i>✦</i><span>REPEAT</span><i>✦</i><span>NO LIMIT</span><i>✦</i><span>BUILD</span><i>✦</i><span>LEARN</span><i>✦</i><span>SHIP</span><i>✦</i><span>REPEAT</span><i>✦</i><span>NO LIMIT</span><i>✦</i><span>BUILD</span><i>✦</i><span>LEARN</span><i>✦</i><span>SHIP</span><i>✦</i><span>REPEAT</span><i>✦</i><span>NO LIMIT</span><i>✦</i><span>BUILD</span><i>✦</i><span>LEARN</span><i>✦</i><span>SHIP</span><i>✦</i><span>REPEAT</span><i>✦</i><span>NO LIMIT</span><i>✦</i><span>BUILD</span><i>✦</i><span>LEARN</span><i>✦</i><span>SHIP</span><i>✦</i><span>REPEAT</span><i>✦</i></div>
+  <section class="wrap split about" id="about">
+    <h2>About</h2>
+    <div>
+      <div class="prose">
+        <p class="lead">Funny enough, the first version of Insturix was a creator insurance platform. Before that I ran a student events company, with a team of 120+ across India and 250+ tickets sold.</p>
+        <p>I’ve closed $10,000 in sales to date. At Insturix I look after product, sales, operations and hiring, and I’ve pitched it at national startup events. Off the clock it’s more sales and marketing, a few projects of my own, and theoretical physics.</p>
       </div>
     </div>
+      <dl class="facts">
+        <div><dt>Lives in</dt><dd>Noida, India</dd></div>
+        <div><dt>Speaks</dt><dd>English and Hindi</dd></div>
+        <div><dt>Studying</dt><dd>BBA, 2024 to 2027</dd></div>
+        <div><dt>On stage</dt><dd>Keynotes at leadership and innovation summits, and chief guest at inter-school debate competitions</dd></div>
+        <div><dt>Interested in</dt><dd>Theoretical physics, quantum computing, propulsion and robotics</dd></div>
+        <div><dt>Basketball</dt><dd>District-level gold medallist</dd></div>
+      </dl>
+  </section>
 
-    <section class="about section-paper" id="about">
-      <div class="section-label reveal"><span>01</span> About</div>
-      <div class="about-grid">
-        <div class="about-title reveal">
-          <h2>Build.<br>Learn.<br><em>Repeat.</em></h2>
-          <svg class="phoenix phoenix-mark" viewBox="0 0 865 621" aria-hidden="true"><g fill="currentColor" fill-rule="evenodd"><path d="M424.0 616.7C422.1 614.4 414.0 605.1 405.9 596.0C397.9 586.9 387.9 575.5 383.8 570.7L376.3 561.8L379.7 549.2C382.4 539.1 389.6 513.6 397.9 484.2C398.5 482.1 399.3 482.8 406.9 491.7C415.4 501.6 418.7 504.7 419.7 503.6C420.5 502.9 416.4 496.3 396.5 466.0C370.1 425.9 336.3 373.9 322.6 352.2C315.5 341.1 309.0 331.5 308.0 331.0C305.9 329.9 280.8 327.0 242.5 323.5C227.1 322.1 213.8 320.7 213.0 320.4C210.8 319.7 173.3 266.4 174.3 265.4C175.0 264.7 198.8 270.7 243.5 283.1C247.3 284.2 259.8 287.5 271.1 290.5C282.5 293.5 293.0 296.4 294.5 297.0C296.0 297.6 297.5 297.9 297.7 297.6C297.9 297.4 296.8 294.3 295.2 290.8L292.3 284.3L275.9 278.7C249.8 269.6 216.7 258.9 187.5 250.1C172.7 245.6 159.6 241.5 158.4 241.0C156.5 240.2 145.4 223.1 118.2 178.5C112.1 168.6 107.3 160.4 107.4 160.3C108.2 159.4 206.6 207.5 242.0 226.0C251.6 231.1 268.4 240.2 279.3 246.2C290.3 252.2 299.3 257.0 299.4 256.8C299.6 256.6 298.5 252.2 296.9 247.0C293.4 234.9 293.0 234.5 263.4 216.8C227.5 195.4 197.0 179.3 131.5 147.2C117.8 140.5 105.8 134.4 105.0 133.7C103.1 132.2 73.2 95.5 53.9 71.0C35.9 48.1 10.7 15.0 3.7 5.2C0.5 0.6 -0.2 -1.7 2.5 0.9C3.8 2.1 16.3 9.2 61.4 34.2C113.5 63.1 153.7 86.0 177.5 100.3C226.6 129.8 252.9 151.2 276.9 181.0C285.8 192.0 307.1 221.0 312.8 229.8C317.1 236.4 317.1 236.4 323.0 262.5C328.3 285.8 335.7 313.6 337.5 317.0C339.1 320.1 347.0 329.9 394.8 388.3L429.0 430.1L428.9 510.8C428.8 555.2 428.5 598.1 428.1 606.2L427.5 620.9L424.0 616.7Z"/><path d="M436.7 605.9C436.3 598.0 436.0 555.0 436.0 510.5L436.1 429.5L449.1 414.0C456.3 405.5 468.4 390.9 476.0 381.5C483.5 372.1 493.9 359.3 499.1 353.0C522.6 324.1 526.0 319.6 528.1 314.1C531.8 304.1 538.8 278.5 543.4 257.4C546.4 244.0 548.9 235.2 550.5 232.2C551.9 229.6 558.7 219.8 565.6 210.5C601.8 161.3 628.7 136.6 680.0 105.3C698.9 93.8 747.2 65.7 768.5 53.8C772.9 51.3 787.5 43.1 801.0 35.5C841.9 12.4 864.3 0.0 864.7 0.4C865.8 1.5 840.1 35.5 797.6 89.0C783.9 106.3 770.6 123.1 768.1 126.3C763.6 132.2 763.5 132.2 726.5 150.7C644.0 192.0 582.5 226.1 574.0 235.2C572.1 237.3 565.4 255.7 566.2 256.6C566.5 256.8 572.2 253.8 578.9 250.0C596.5 239.9 635.0 220.0 681.8 196.7C717.3 179.0 757.0 160.0 758.4 160.0C758.9 160.0 718.7 225.5 711.7 236.1C708.9 240.5 708.3 240.9 699.6 243.4C685.0 247.7 614.0 270.7 582.2 281.3L573.0 284.4L570.0 290.8C568.3 294.3 567.0 297.6 567.0 298.0C567.0 298.4 568.9 298.1 571.2 297.3C573.6 296.5 580.5 294.6 586.5 293.0C606.4 287.8 616.1 285.2 651.5 275.7C693.9 264.3 693.5 264.4 692.4 266.1C691.7 267.4 681.7 281.5 662.7 308.3C658.8 313.7 654.8 318.8 653.6 319.5C652.3 320.3 642.7 321.6 628.0 322.9C579.1 327.3 560.4 329.1 558.0 329.6C556.1 330.0 553.4 333.5 546.1 345.3C540.9 353.7 534.8 363.4 532.5 367.0C530.1 370.6 523.3 381.1 517.3 390.5C511.3 399.9 497.8 420.6 487.5 436.5C457.6 482.5 446.0 501.2 446.0 503.4C446.0 505.1 446.9 504.5 450.5 500.5C453.0 497.8 457.3 492.5 460.2 488.8C463.0 485.1 465.5 482.1 465.6 482.3C466.0 482.7 481.1 535.9 484.6 549.4L487.9 562.3L474.8 577.4C467.5 585.7 457.0 597.7 451.4 604.0C445.8 610.3 440.3 616.6 439.3 617.9L437.3 620.3L436.7 605.9Z"/><path d="M356.4 539.1C351.5 533.0 347.5 527.6 347.5 527.2C347.5 525.5 374.4 462.0 375.1 462.0C376.1 462.0 391.0 472.3 391.0 473.0C391.0 473.3 385.2 490.8 378.2 511.9L365.4 550.4L356.4 539.1Z"/><path d="M498.5 548.1C497.2 545.8 473.0 476.0 473.0 474.2C473.0 472.7 489.2 461.8 490.0 462.7C491.0 463.7 513.1 515.5 515.6 522.7L517.5 528.0L513.9 531.7C512.0 533.8 508.2 538.2 505.5 541.5C502.8 544.8 500.3 547.9 499.9 548.3C499.5 548.8 498.9 548.7 498.5 548.1Z"/><path d="M373.9 448.7C372.5 447.5 361.5 438.9 349.5 429.5C314.6 402.4 247.9 349.2 240.5 342.6C236.7 339.2 236.6 339.1 239.0 339.0C241.6 339.0 262.3 341.6 287.0 345.1C298.0 346.6 301.9 347.5 303.0 348.9C314.0 362.2 375.2 445.8 376.6 449.5C377.4 451.5 377.0 451.4 373.9 448.7Z"/><path d="M488.0 449.6C488.0 447.1 549.5 363.9 560.7 351.2C563.9 347.5 563.9 347.5 606.0 342.0C615.1 340.8 624.4 339.5 626.8 339.1C629.1 338.6 631.0 338.4 631.0 338.5C631.0 338.7 626.5 342.4 620.9 346.7C615.4 351.0 591.0 370.4 566.7 389.8C522.9 424.9 490.4 450.0 488.8 450.0C488.4 450.0 488.0 449.8 488.0 449.6Z"/><path d="M409.0 390.8C396.6 374.3 386.1 360.0 385.6 359.0C385.0 357.7 387.2 349.6 392.8 331.8C402.4 301.6 405.0 292.8 405.0 290.7C405.0 289.4 403.5 289.0 396.8 288.8L388.6 288.5L395.1 282.4C422.4 256.4 426.8 253.5 439.0 253.5C445.1 253.5 447.5 254.0 451.8 256.1C456.7 258.5 457.4 258.6 460.8 257.4C466.1 255.5 473.8 255.7 478.6 257.9C482.1 259.5 490.0 267.2 490.0 269.1C490.0 269.5 487.5 270.1 484.4 270.5C476.9 271.4 467.4 276.5 463.5 281.6C461.8 283.8 459.8 288.2 459.1 291.3L457.7 296.9L463.9 314.2C467.4 323.7 472.4 338.1 475.2 346.1L480.2 360.7L466.2 378.6C458.5 388.4 448.0 401.9 442.8 408.4C437.7 415.0 433.1 420.5 432.5 420.6C431.9 420.8 421.4 407.4 409.0 390.8Z"/><path d="M444.2 269.7C445.8 269.1 447.0 268.2 447.0 267.9C447.0 266.7 441.8 265.0 438.0 265.0C434.2 265.0 427.0 267.7 427.0 269.0C427.0 270.2 435.3 271.9 438.5 271.4C440.1 271.2 442.7 270.4 444.2 269.7Z"/></g></svg>
-        </div>
-        <div class="about-copy reveal">
-          <p class="lede">I’m Nimit Jain. I live in Noida, India, and I run Insturix, a vibe production platform. Funny enough, the first version was a creator insurance platform.</p>
-          <p>I’ve closed $10,000 in sales to date. My first company was a student events company: a team of 120+ across India and 250+ tickets sold. Since then I’ve pitched at national startup events, and at Insturix I handle product, sales, operations and hiring.</p>
-          <p>Off the clock it’s more sales and marketing, plus an automated GTM system, a quant trading system, a machine reasoning lab and theoretical physics.</p>
-        </div>
+  <section class="wrap split" id="insturix">
+    <div class="stick">
+      <h2>Insturix</h2>
+      <img class="ilogo" src="insturix-logo.svg" width="176" height="176" alt="Insturix logo" loading="lazy">
+    </div>
+    <div>
+      <div class="prose">
+        <p class="lead">The company I started in 2025. It’s a vibe production platform, which is vibe coding applied to content.</p>
+      </div>
+      <dl class="facts">
+        <div><dt>Tagline</dt><dd>One tab, Entire Production</dd></div>
+        <div><dt>Started</dt><dd>Incorporated in Noida in May 2025, recognised by DPIIT in August 2025</dd></div>
+        <div><dt>Team</dt><dd>20+ people across design, development and business development</dd></div>
+        <div><dt>Made for</dt><dd>Agencies, editors, creators and power users</dd></div>
+        <div><dt>Backed by</dt><dd>State government grants, Google for Startups, Microsoft for Startups and Claude for Startups</dd></div>
+        <div><dt>Incubated at</dt><dd>Shiv Nadar University</dd></div>
+        <div><dt>Website</dt><dd><a href="https://insturix.com" target="_blank" rel="noopener">insturix.com</a></dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="time" id="background">
+    <div class="timehead">
+      <h2>What I’ve done so far</h2>
+      <p>Sales, marketing, operations, product and teaching, often at the same time. Open a row for the details.</p>
+    </div>
+    <div class="chart">
+      <div class="axis" aria-hidden="true">
+        <i style="--m:3">2023</i><i style="--m:15">2024</i><i style="--m:27">2025</i><i style="--m:39">2026</i><i style="--m:51">2027</i>
+        <b id="now" style="--m:50.7"></b>
       </div>
 
-      <div class="stats reveal" aria-label="A few facts">
-        <div><span>Based in</span><strong>Noida, India</strong></div>
-        <div><span>Languages</span><strong>English, Hindi</strong></div>
-        <div><span>Studying</span><strong>BBA, 2024 to 2027</strong></div>
-        <div><span>Interests</span><strong>Physics, robotics, basketball, public speaking</strong></div>
-      </div>
-    </section>
+      <details open>
+        <summary><span class="who"><strong>Insturix</strong><em>Founder and CEO</em></span><span class="track"><u class="live open" style="--s:31;--e:63"><time>May 2025 to now</time></u></span></summary>
+        <ul>
+          <li>Took it from incorporation in May 2025 to DPIIT recognition that August.</li>
+          <li>850+ customers, paid and free, in the first 3.5 months.</li>
+          <li>Built a team of 20+ across design, development and business development.</li>
+          <li>Wrote the sales playbooks and pitched brand managers and creative agencies across India.</li>
+        </ul>
+      </details>
+      <details>
+        <summary><span class="who"><strong>Business development</strong><em>Intern, performance marketing agency</em></span><span class="track"><u style="--s:43;--e:46"></u><time class="before" style="--at:43">May to Jul 2026</time></span></summary>
+        <ul>
+          <li>15 to 35 outbound calls a day, plus email and LinkedIn outreach.</li>
+          <li>Ran discovery calls end to end and wrote client proposals and decks.</li>
+          <li>Sourced and enriched 431 NGO leads, and built a Shopify detector to qualify D2C leads.</li>
+          <li>Owned the Meta Ads lead flow and the company LinkedIn channel.</li>
+        </ul>
+      </details>
+      <details>
+        <summary><span class="who"><strong>Charchit Jain Foundation</strong><em>Volunteer teacher</em></span><span class="track"><u style="--s:31;--e:34"></u><time style="--at:34">May to Jul 2025</time></span></summary>
+        <ul>
+          <li>Taught maths and science to students aged 10 to 14, with the focus on concepts and critical thinking.</li>
+        </ul>
+      </details>
+      <details>
+        <summary><span class="who"><strong>BBA</strong><em>Student</em></span><span class="track"><u class="live" style="--s:22;--e:58"><time>2024 to 2027</time></u></span></summary>
+        <ul>
+          <li>Business management, managerial economics and accounting.</li>
+        </ul>
+      </details>
+      <details>
+        <summary><span class="who"><strong>First company</strong><em>Founder, student events</em></span><span class="track"><u style="--s:9;--e:19"></u><time style="--at:19">Jul 2023 to Apr 2024</time></span></summary>
+        <ul>
+          <li>Led a team of 120+ across India, covering logistics, content and partnerships.</li>
+          <li>Sold 250+ tickets.</li>
+          <li>Partnered with IIT Roorkee, IIT Guwahati and IIT Bhubaneswar, and brought in corporate sponsors.</li>
+        </ul>
+      </details>
+      <details>
+        <summary><span class="who"><strong>Leadership symposium</strong><em>President</em></span><span class="track"><u style="--s:6;--e:14"></u><time style="--at:14">Apr to Nov 2023</time></span></summary>
+        <ul>
+          <li>Ran one of the largest public speaking and leadership symposiums in Delhi NCR.</li>
+          <li>110+ paid participants, and 100+ students trained in negotiation, oratory and team building.</li>
+          <li>Personally trained 30+ people in sales techniques.</li>
+        </ul>
+      </details>
+      <details>
+        <summary><span class="who"><strong>Student conference</strong><em>Senior convenor</em></span><span class="track"><u style="--s:0;--e:10"></u><time style="--at:10">Oct 2022 to Jul 2023</time></span></summary>
+        <ul>
+          <li>Ran event production, speaker coordination and partnership outreach.</li>
+          <li>Led 20+ volunteers and grew school outreach to 10+ institutions.</li>
+          <li>Converted 50+ paid participants through direct sales calls.</li>
+        </ul>
+      </details>
+    </div>
+  </section>
 
-    <section class="insturix section-ink" id="insturix">
-      <div class="section-label reveal"><span>02</span> The company</div>
-      <div class="insturix-intro reveal">
-        <div class="ins-head">
-          <p class="eyebrow">Insturix</p>
-          <h2>What<br><em>I run.</em></h2>
-        </div>
-        <div class="insturix-copy">
-          <p>The company I started in Noida in 2025 and run today.</p>
-          <a class="text-link ins-link" href="https://insturix.com" target="_blank" rel="noopener">insturix.com <span>↗</span></a>
-        </div>
-      </div>
+  <section class="wrap split" id="afterhours">
+    <h2>After hours</h2>
+    <div class="projects">
+      <article>
+        <h3>Automated GTM</h3>
+        <p>The go-to-market system I built for Insturix. It records and transcribes every call, works out who said what, matches each call to the right lead, sends a bot into my meetings, and writes daily and weekly reports with the action items. It all runs on my own machine.</p>
+      </article>
+      <article>
+        <h3>Quant trading system</h3>
+        <p>A systematic equities strategy for the Indian and US markets. It ranks stocks from the Russell 1000 and Nifty 200 on momentum, value, growth, quality and risk, sizes positions by volatility, and caps exposure by stock and sector. Strategies are backtested on point-in-time data with fees, spread and slippage included, and returns are broken down with factor models such as Carhart four-factor. Currently in paper trading.</p>
+      </article>
+      <article>
+        <h3>Machine reasoning lab</h3>
+        <p>Research into how a machine could work things out for itself, with no language model inside. Small networks, trained from scratch, search for maths proofs, and a physics simulator tests what causes what. A proof checker or the simulator marks every answer. It’s early work, and the failed experiments stay on record.</p>
+      </article>
+    </div>
+  </section>
 
-      <div class="production-list reveal">
-        <article><span>01</span><h3>What</h3><p>A vibe production platform, which is vibe coding applied to content. It started as a creator insurance platform.</p><b>One tab, Entire Production</b></article>
-        <article><span>02</span><h3>Where</h3><p>Noida, India. Incorporated in May 2025 and recognized by DPIIT in August 2025.</p><b>Since 2025</b></article>
-        <article><span>03</span><h3>Team</h3><p>20+ people across design, development and business development.</p><b>20+ people</b></article>
-        <article><span>04</span><h3>For</h3><p>Agencies, editors, creators and power users.</p><b>Video teams</b></article>
-      </div>
-    </section>
+  <section class="wrap split" id="contact">
+    <h2>Find me</h2>
+    <div>
+      <p class="mail"><a href="mailto:admin@insturix.com">admin@insturix.com</a><button type="button" data-mail="admin@insturix.com">Copy</button></p>
+      <ul class="links">
+        <li><a href="https://in.linkedin.com/in/nimit-jain2005" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://x.com/nimitgotnolimit" target="_blank" rel="noopener">X</a></li>
+        <li><a href="https://www.instagram.com/nimitgotnolimit/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://www.youtube.com/@nimitgotnolimit" target="_blank" rel="noopener">YouTube</a></li>
+        <li><a href="https://topmate.io/nimitgotnolimit" target="_blank" rel="noopener">Topmate, for 1:1 calls</a></li>
+      </ul>
+    </div>
+  </section>
+</main>
 
-    <section class="record section-paper" id="background">
-      <div class="section-label reveal"><span>03</span> Background</div>
-      <div class="record-heading reveal">
-        <div class="rh-title"><h2>What I’ve<br>done<br><em>so far.</em></h2></div>
-        <p>A mix of sales, marketing, operations, product and teaching. Several of these overlapped.</p>
-      </div>
-
-      <div class="rec-list reveal">
-        <article class="rec featured">
-          <div class="rec-when">May 2025<br>to now</div>
-          <div class="rec-main"><h3>Insturix</h3><p class="rec-role">Founder &amp; CEO</p></div>
-          <ul class="rec-points">
-            <li>Incorporated in May 2025, DPIIT-recognized in August 2025, and backed by state government grants, Google for Startups, Microsoft for Startups and Claude for Startups.</li>
-            <li>850+ customers, paid and free, in the first 3.5 months.</li>
-            <li>A team of 20+ across design, development and business development.</li>
-            <li>Wrote the sales playbooks and pitched brand managers and creative agencies across India.</li>
-            <li>Pitched investors at national startup events.</li>
-          </ul>
-          <div class="rec-tags"><span>Product</span><span>Sales</span><span>Operations</span><span>Hiring</span></div>
-        </article>
-        <article class="rec">
-          <div class="rec-when">May 2026<br>to Jul 2026</div>
-          <div class="rec-main"><h3>Business development</h3><p class="rec-role">Intern at a performance marketing agency</p></div>
-          <ul class="rec-points">
-            <li>15 to 35 outbound calls a day, plus email and LinkedIn outreach.</li>
-            <li>Ran discovery calls end to end and wrote client proposals and decks.</li>
-            <li>Sourced and enriched 431 NGO leads, and built a Shopify detector to qualify D2C leads.</li>
-            <li>Owned the Meta Ads lead flow and the company LinkedIn channel.</li>
-          </ul>
-          <div class="rec-tags"><span>Sales</span><span>Marketing</span></div>
-        </article>
-        <article class="rec">
-          <div class="rec-when">May 2025<br>to Jul 2025</div>
-          <div class="rec-main"><h3>Charchit Jain Foundation</h3><p class="rec-role">Volunteer teacher</p></div>
-          <ul class="rec-points">
-            <li>Maths and science for students aged 10 to 14, with the focus on concepts and critical thinking.</li>
-          </ul>
-          <div class="rec-tags"><span>Teaching</span></div>
-        </article>
-        <article class="rec">
-          <div class="rec-when">Jul 2023<br>to Apr 2024</div>
-          <div class="rec-main"><h3>First company</h3><p class="rec-role">Founder of a student events company</p></div>
-          <ul class="rec-points">
-            <li>Led a team of 120+ across India, covering logistics, content and partnerships.</li>
-            <li>Sold 250+ tickets.</li>
-            <li>Partnerships with IIT Roorkee, IIT Guwahati and IIT Bhubaneswar, plus corporate sponsors.</li>
-          </ul>
-          <div class="rec-tags"><span>Sales</span><span>Partnerships</span><span>Operations</span></div>
-        </article>
-        <article class="rec">
-          <div class="rec-when">Apr 2023<br>to Nov 2023</div>
-          <div class="rec-main"><h3>Leadership symposium</h3><p class="rec-role">President</p></div>
-          <ul class="rec-points">
-            <li>Ran one of the largest public speaking and leadership symposiums in Delhi NCR.</li>
-            <li>110+ paid participants, and 100+ students trained in negotiation, oratory and team building.</li>
-            <li>Personally trained 30+ people in sales techniques.</li>
-          </ul>
-          <div class="rec-tags"><span>Sales</span><span>Events</span><span>Teaching</span></div>
-        </article>
-        <article class="rec">
-          <div class="rec-when">Oct 2022<br>to Jul 2023</div>
-          <div class="rec-main"><h3>Student conference</h3><p class="rec-role">Senior convenor</p></div>
-          <ul class="rec-points">
-            <li>Ran event production, speaker coordination and partnership outreach.</li>
-            <li>Led 20+ volunteers and grew school outreach to 10+ institutions.</li>
-            <li>Converted 50+ paid participants through direct sales calls.</li>
-          </ul>
-          <div class="rec-tags"><span>Sales</span><span>Events</span><span>Operations</span></div>
-        </article>
-        <article class="rec">
-          <div class="rec-when">Over<br>the years</div>
-          <div class="rec-main"><h3>Public speaking</h3><p class="rec-role">Keynotes and guest appearances</p></div>
-          <ul class="rec-points">
-            <li>Keynote speaker at leadership and innovation summits.</li>
-            <li>Chief guest at multiple inter-school debate competitions.</li>
-          </ul>
-          <div class="rec-tags"><span>Speaking</span></div>
-        </article>
-        <article class="rec">
-          <div class="rec-when">2024<br>to 2027</div>
-          <div class="rec-main"><h3>BBA</h3><p class="rec-role">Business administration</p></div>
-          <ul class="rec-points">
-            <li>Business management, managerial economics and accounting.</li>
-          </ul>
-          <div class="rec-tags"><span>Business</span></div>
-        </article>
-      </div>
-    </section>
-
-    <section class="backing section-signal">
-      <div class="backing-copy reveal">
-        <div class="section-label"><span>04</span> Backing</div>
-        <h2>Backed<br>by.</h2>
-        <p>The governments, programs and institutions behind Insturix.</p>
-      </div>
-      <div class="stamps reveal">
-        <div>State government grants <span>Government</span></div>
-        <div>DPIIT recognized <span>Govt of India, Aug 2025</span></div>
-        <div>Google for Startups <span>2025</span></div>
-        <div>Microsoft for Startups <span>2025</span></div>
-        <div>Claude for Startups <span>Anthropic</span></div>
-        <div>Incubated at Shiv Nadar University <span>Incubator</span></div>
-      </div>
-    </section>
-
-    <section class="writing section-paper" id="afterhours">
-      <div class="section-label reveal"><span>05</span> After hours</div>
-      <div class="writing-heading reveal">
-        <h2>After<br><em>hours.</em></h2>
-      </div>
-
-      <div class="writing-list reveal">
-        <article><span>2026 to now</span><h3>Automated GTM</h3><p>The go-to-market system I built for Insturix. It records and transcribes every call, works out who said what, matches each call to the right lead, sends a bot into my meetings, and writes daily and weekly reports with the action items. It all runs on my own machine.</p></article>
-        <article><span>Research</span><h3>Machine reasoning lab</h3><p>Research into how a machine could work things out for itself, with no language model inside. Small networks, trained from scratch, search for maths proofs, and a physics simulator tests what causes what. A proof checker or the simulator marks every answer. It’s early work, and the failed experiments stay on record.</p></article>
-        <article><span>Ongoing</span><h3>Quant trading system</h3><p>A systematic equities strategy for the Indian and US markets. It ranks stocks from the Russell 1000 and Nifty 200 on momentum, value, growth, quality and risk, sizes positions by volatility, and caps exposure by stock and sector. Strategies are backtested on point-in-time data with fees, spread and slippage included, and returns are broken down with factor models such as Carhart four-factor. Currently in paper trading.</p></article>
-        <article><span>Interests</span><h3>Physics</h3><p>Theoretical physics, quantum computing and propulsion research.</p></article>
-        <article><span>School days</span><h3>Basketball</h3><p>District-level gold medallist.</p></article>
-      </div>
-    </section>
-
-    <section class="contact section-ink" id="contact">
-      <div class="contact-phoenix" aria-hidden="true">
-        <svg class="phoenix" viewBox="0 0 865 621"><g fill="currentColor" fill-rule="evenodd"><path d="M424.0 616.7C422.1 614.4 414.0 605.1 405.9 596.0C397.9 586.9 387.9 575.5 383.8 570.7L376.3 561.8L379.7 549.2C382.4 539.1 389.6 513.6 397.9 484.2C398.5 482.1 399.3 482.8 406.9 491.7C415.4 501.6 418.7 504.7 419.7 503.6C420.5 502.9 416.4 496.3 396.5 466.0C370.1 425.9 336.3 373.9 322.6 352.2C315.5 341.1 309.0 331.5 308.0 331.0C305.9 329.9 280.8 327.0 242.5 323.5C227.1 322.1 213.8 320.7 213.0 320.4C210.8 319.7 173.3 266.4 174.3 265.4C175.0 264.7 198.8 270.7 243.5 283.1C247.3 284.2 259.8 287.5 271.1 290.5C282.5 293.5 293.0 296.4 294.5 297.0C296.0 297.6 297.5 297.9 297.7 297.6C297.9 297.4 296.8 294.3 295.2 290.8L292.3 284.3L275.9 278.7C249.8 269.6 216.7 258.9 187.5 250.1C172.7 245.6 159.6 241.5 158.4 241.0C156.5 240.2 145.4 223.1 118.2 178.5C112.1 168.6 107.3 160.4 107.4 160.3C108.2 159.4 206.6 207.5 242.0 226.0C251.6 231.1 268.4 240.2 279.3 246.2C290.3 252.2 299.3 257.0 299.4 256.8C299.6 256.6 298.5 252.2 296.9 247.0C293.4 234.9 293.0 234.5 263.4 216.8C227.5 195.4 197.0 179.3 131.5 147.2C117.8 140.5 105.8 134.4 105.0 133.7C103.1 132.2 73.2 95.5 53.9 71.0C35.9 48.1 10.7 15.0 3.7 5.2C0.5 0.6 -0.2 -1.7 2.5 0.9C3.8 2.1 16.3 9.2 61.4 34.2C113.5 63.1 153.7 86.0 177.5 100.3C226.6 129.8 252.9 151.2 276.9 181.0C285.8 192.0 307.1 221.0 312.8 229.8C317.1 236.4 317.1 236.4 323.0 262.5C328.3 285.8 335.7 313.6 337.5 317.0C339.1 320.1 347.0 329.9 394.8 388.3L429.0 430.1L428.9 510.8C428.8 555.2 428.5 598.1 428.1 606.2L427.5 620.9L424.0 616.7Z"/><path d="M436.7 605.9C436.3 598.0 436.0 555.0 436.0 510.5L436.1 429.5L449.1 414.0C456.3 405.5 468.4 390.9 476.0 381.5C483.5 372.1 493.9 359.3 499.1 353.0C522.6 324.1 526.0 319.6 528.1 314.1C531.8 304.1 538.8 278.5 543.4 257.4C546.4 244.0 548.9 235.2 550.5 232.2C551.9 229.6 558.7 219.8 565.6 210.5C601.8 161.3 628.7 136.6 680.0 105.3C698.9 93.8 747.2 65.7 768.5 53.8C772.9 51.3 787.5 43.1 801.0 35.5C841.9 12.4 864.3 0.0 864.7 0.4C865.8 1.5 840.1 35.5 797.6 89.0C783.9 106.3 770.6 123.1 768.1 126.3C763.6 132.2 763.5 132.2 726.5 150.7C644.0 192.0 582.5 226.1 574.0 235.2C572.1 237.3 565.4 255.7 566.2 256.6C566.5 256.8 572.2 253.8 578.9 250.0C596.5 239.9 635.0 220.0 681.8 196.7C717.3 179.0 757.0 160.0 758.4 160.0C758.9 160.0 718.7 225.5 711.7 236.1C708.9 240.5 708.3 240.9 699.6 243.4C685.0 247.7 614.0 270.7 582.2 281.3L573.0 284.4L570.0 290.8C568.3 294.3 567.0 297.6 567.0 298.0C567.0 298.4 568.9 298.1 571.2 297.3C573.6 296.5 580.5 294.6 586.5 293.0C606.4 287.8 616.1 285.2 651.5 275.7C693.9 264.3 693.5 264.4 692.4 266.1C691.7 267.4 681.7 281.5 662.7 308.3C658.8 313.7 654.8 318.8 653.6 319.5C652.3 320.3 642.7 321.6 628.0 322.9C579.1 327.3 560.4 329.1 558.0 329.6C556.1 330.0 553.4 333.5 546.1 345.3C540.9 353.7 534.8 363.4 532.5 367.0C530.1 370.6 523.3 381.1 517.3 390.5C511.3 399.9 497.8 420.6 487.5 436.5C457.6 482.5 446.0 501.2 446.0 503.4C446.0 505.1 446.9 504.5 450.5 500.5C453.0 497.8 457.3 492.5 460.2 488.8C463.0 485.1 465.5 482.1 465.6 482.3C466.0 482.7 481.1 535.9 484.6 549.4L487.9 562.3L474.8 577.4C467.5 585.7 457.0 597.7 451.4 604.0C445.8 610.3 440.3 616.6 439.3 617.9L437.3 620.3L436.7 605.9Z"/><path d="M356.4 539.1C351.5 533.0 347.5 527.6 347.5 527.2C347.5 525.5 374.4 462.0 375.1 462.0C376.1 462.0 391.0 472.3 391.0 473.0C391.0 473.3 385.2 490.8 378.2 511.9L365.4 550.4L356.4 539.1Z"/><path d="M498.5 548.1C497.2 545.8 473.0 476.0 473.0 474.2C473.0 472.7 489.2 461.8 490.0 462.7C491.0 463.7 513.1 515.5 515.6 522.7L517.5 528.0L513.9 531.7C512.0 533.8 508.2 538.2 505.5 541.5C502.8 544.8 500.3 547.9 499.9 548.3C499.5 548.8 498.9 548.7 498.5 548.1Z"/><path d="M373.9 448.7C372.5 447.5 361.5 438.9 349.5 429.5C314.6 402.4 247.9 349.2 240.5 342.6C236.7 339.2 236.6 339.1 239.0 339.0C241.6 339.0 262.3 341.6 287.0 345.1C298.0 346.6 301.9 347.5 303.0 348.9C314.0 362.2 375.2 445.8 376.6 449.5C377.4 451.5 377.0 451.4 373.9 448.7Z"/><path d="M488.0 449.6C488.0 447.1 549.5 363.9 560.7 351.2C563.9 347.5 563.9 347.5 606.0 342.0C615.1 340.8 624.4 339.5 626.8 339.1C629.1 338.6 631.0 338.4 631.0 338.5C631.0 338.7 626.5 342.4 620.9 346.7C615.4 351.0 591.0 370.4 566.7 389.8C522.9 424.9 490.4 450.0 488.8 450.0C488.4 450.0 488.0 449.8 488.0 449.6Z"/><path d="M409.0 390.8C396.6 374.3 386.1 360.0 385.6 359.0C385.0 357.7 387.2 349.6 392.8 331.8C402.4 301.6 405.0 292.8 405.0 290.7C405.0 289.4 403.5 289.0 396.8 288.8L388.6 288.5L395.1 282.4C422.4 256.4 426.8 253.5 439.0 253.5C445.1 253.5 447.5 254.0 451.8 256.1C456.7 258.5 457.4 258.6 460.8 257.4C466.1 255.5 473.8 255.7 478.6 257.9C482.1 259.5 490.0 267.2 490.0 269.1C490.0 269.5 487.5 270.1 484.4 270.5C476.9 271.4 467.4 276.5 463.5 281.6C461.8 283.8 459.8 288.2 459.1 291.3L457.7 296.9L463.9 314.2C467.4 323.7 472.4 338.1 475.2 346.1L480.2 360.7L466.2 378.6C458.5 388.4 448.0 401.9 442.8 408.4C437.7 415.0 433.1 420.5 432.5 420.6C431.9 420.8 421.4 407.4 409.0 390.8Z"/><path d="M444.2 269.7C445.8 269.1 447.0 268.2 447.0 267.9C447.0 266.7 441.8 265.0 438.0 265.0C434.2 265.0 427.0 267.7 427.0 269.0C427.0 270.2 435.3 271.9 438.5 271.4C440.1 271.2 442.7 270.4 444.2 269.7Z"/></g></svg>
-      </div>
-      <div class="contact-content reveal">
-        <div class="section-label"><span>06</span> Contact</div>
-        <p>The easiest way to reach me is email.</p>
-        <h2>Find<br><em>me.</em></h2>
-        <p class="mailline"><a href="mailto:admin@insturix.com">admin@insturix.com</a><button class="copy-mail" type="button" data-mail="admin@insturix.com" aria-label="Copy email address">Copy</button></p>
-      </div>
-      <div class="contact-links reveal">
-        <a href="https://topmate.io/nimitgotnolimit" target="_blank" rel="noopener">Topmate, 1:1 calls <span>↗</span></a>
-        <a href="https://in.linkedin.com/in/nimit-jain2005" target="_blank" rel="noopener">LinkedIn <span>↗</span></a>
-        <a href="https://x.com/nimitgotnolimit" target="_blank" rel="noopener">X <span>↗</span></a>
-        <a href="https://www.instagram.com/nimitgotnolimit/" target="_blank" rel="noopener">Instagram <span>↗</span></a>
-        <a href="https://www.youtube.com/@nimitgotnolimit" target="_blank" rel="noopener">YouTube <span>↗</span></a>
-        <a href="https://insturix.com" target="_blank" rel="noopener">Insturix <span>↗</span></a>
-      </div>
-      <footer>
-        <span>Nimit Jain © 2026</span>
-        <span>Noida, Delhi NCR / India</span>
-        <a href="#top">Back to top ↑</a>
-      </footer>
-    </section>
-  </main>
-
-  <script>(() => {
-  'use strict';
-  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const progress = document.querySelector('.progress span');
-  const menuButton = document.querySelector('.menu-button');
-  const nav = document.querySelector('.site-nav');
-
-  const updateProgress = () => {
-    const max = document.documentElement.scrollHeight - window.innerHeight;
-    const value = max > 0 ? (window.scrollY / max) * 100 : 0;
-    progress.style.width = `${value}%`;
-  };
-  updateProgress();
-  window.addEventListener('scroll', updateProgress, { passive: true });
-  window.addEventListener('resize', updateProgress);
-
-  menuButton?.addEventListener('click', () => {
-    const open = nav.classList.toggle('open');
-    menuButton.setAttribute('aria-expanded', String(open));
-    menuButton.textContent = open ? 'Close' : 'Menu';
-  });
-  nav?.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
-    nav.classList.remove('open');
-    menuButton?.setAttribute('aria-expanded', 'false');
-    if (menuButton) menuButton.textContent = 'Menu';
-  }));
-
-  const revealAll = () => document.querySelectorAll('.reveal').forEach(el => el.classList.add('in'));
-  if (reduced || !('IntersectionObserver' in window)) {
-    revealAll();
-  } else {
-    const observer = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('in');
-          observer.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.08, rootMargin: '0px 0px -8% 0px' });
-    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
-    window.setTimeout(revealAll, 1800);
-  }
-
-  const counters = document.querySelectorAll('[data-count]');
-  const animateCounter = el => {
-    const target = Number(el.dataset.count || 0);
-    const suffix = el.dataset.suffix || '';
-    const pad = Number(el.dataset.pad || 0);
-    if (reduced) {
-      el.textContent = String(target).padStart(pad, '0') + suffix;
-      return;
-    }
-    const start = performance.now();
-    const duration = 900;
-    const tick = now => {
-      const p = Math.min((now - start) / duration, 1);
-      const eased = 1 - Math.pow(1 - p, 3);
-      el.textContent = String(Math.round(target * eased)).padStart(pad, '0') + (p === 1 ? suffix : '');
-      if (p < 1) requestAnimationFrame(tick);
-    };
-    requestAnimationFrame(tick);
-  };
-  if ('IntersectionObserver' in window) {
-    const counterObserver = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          animateCounter(entry.target);
-          counterObserver.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.5 });
-    counters.forEach(el => counterObserver.observe(el));
-  } else counters.forEach(animateCounter);
-
-  if (!reduced) {
-    const phoenix = document.querySelector('.phoenix-back');
-    const visual = document.querySelector('.hero-visual');
-    visual?.addEventListener('pointermove', event => {
-      const rect = visual.getBoundingClientRect();
-      const x = (event.clientX - rect.left) / rect.width - 0.5;
-      const y = (event.clientY - rect.top) / rect.height - 0.5;
-      phoenix.style.transform = `translate(${x * 12}px, ${y * 10}px) rotate(${-2 + x * 2}deg)`;
-    });
-    visual?.addEventListener('pointerleave', () => phoenix.style.transform = 'rotate(-2deg)');
-  }
-})();
-</script>
-<!-- ============================================================
-     MOTION LAYER + SITE ADDITIONS
-     Additive. Everything the rewrite needed beyond the base design
-     lives in this block. Every effect is disabled under
-     prefers-reduced-motion.
-     The marquee is NOT here: it is a pure CSS loop in the base
-     stylesheet (exact period, no JS), so it cannot glitch.
-     ============================================================ -->
-<style>
-:root{ --mo:cubic-bezier(.16,1,.3,1); }
-
-/* 1. HERO HEADLINE: three lines wipe up out of a mask, 100ms apart.
-      clip-path with negative insets so the signal dot is never clipped. */
-.js .hero h1.reveal{opacity:1;transform:none;transition:none}
-.js .hero h1 span{
-  transform:translateY(.34em);
-  clip-path:inset(-18% -12% 108% -12%);
-  transition:transform 1.05s var(--mo), clip-path 1.05s var(--mo);
-  will-change:transform,clip-path;
-}
-.js .hero h1.in span{transform:none;clip-path:inset(-18% -12% -22% -12%)}
-.js .hero h1.in span:nth-child(2){transition-delay:.1s}
-.js .hero h1.in span:nth-child(3){transition-delay:.2s}
-
-/* 2. STAGGER: grid children rise one after another. Uses an animation (not a
-      transition or transform) so the base hover lift and row transitions on
-      the same elements keep working. */
-@keyframes mo-rise{from{opacity:0;translate:0 26px}to{opacity:1;translate:0 0}}
-.js .stagger.reveal{opacity:1;transform:none;transition:none}
-.js .stagger > *{opacity:0}
-.js .stagger.stagger-in > *{opacity:1;animation:mo-rise .66s var(--mo) backwards}
-.js .stagger.stagger-in > *:nth-child(2){animation-delay:.07s}
-.js .stagger.stagger-in > *:nth-child(3){animation-delay:.14s}
-.js .stagger.stagger-in > *:nth-child(4){animation-delay:.21s}
-.js .stagger.stagger-in > *:nth-child(5){animation-delay:.28s}
-.js .stagger.stagger-in > *:nth-child(6){animation-delay:.35s}
-.js .stagger.stagger-in > *:nth-child(n+7){animation-delay:.42s}
-
-/* 3. PORTRAIT eases in behind its torn clip-path */
-.js .portrait-wrap img{transform:scale(1.06);opacity:0;transition:transform 1.6s var(--mo),opacity 1.1s linear}
-.js .hero-visual.in .portrait-wrap img{transform:none;opacity:1}
-
-/* 4. ORBITS drift continuously (they were static rings) */
-@keyframes mo-spin{to{transform:rotate(360deg)}}
-@keyframes mo-spin-r{to{transform:rotate(-360deg)}}
-.js .orbit{transform-origin:50% 50%}
-.js .orbit-a{animation:mo-spin 58s linear infinite}
-.js .orbit-b{animation:mo-spin-r 44s linear infinite}
-
-/* 5. MAGNETIC buttons: JS sets the offset, CSS owns the spring back */
-.js .button,.js .nav-cta{will-change:transform}
-.js .button{transition:transform .34s var(--mo),background .12s linear,color .12s linear}
-.js .button.mo-mag{transition:transform .08s linear}
-
-/* 6. HEADER gets a hairline once you leave the top. Its HEIGHT never changes:
-      a height change shifts the page under the cursor and can flicker at the
-      scroll threshold. */
-.js .site-header{transition:background .3s linear,box-shadow .3s linear}
-.js .site-header.mo-scrolled{box-shadow:0 1px 0 rgba(10,10,9,.28)}
-
-/* 7. PROCESS ROWS: the flow tag slides on hover */
-.js .production-list article > :last-child{transition:transform .28s var(--mo)}
-.js .production-list article:hover > :last-child{transform:translateX(7px)}
-
-/* ---- additions for the rewritten sections ---- */
-.insturix-copy p.insturix-note{font:700 11px/1.7 var(--mono);text-transform:uppercase;letter-spacing:.06em;color:#8f8a80;margin:0 0 30px;max-width:46ch}
-/* stamp sub-labels: the stamps use a tight display font, which made longer labels unreadable */
-.stamps div{gap:18px}
-.stamps span{flex:none;max-width:10em;text-align:right;letter-spacing:.07em;line-height:1.4}
-
-/* operating principle: a full-width band under the proof grid */
-
-/* after-hours rows are not links, so they need the row rules the links had */
-.writing-list article{display:grid;grid-template-columns:.45fr 1.25fr .85fr 35px;gap:30px;align-items:center;padding:30px 8px;border-bottom:1px solid var(--ink);transition:padding .12s linear,background .12s linear,color .12s linear}
-.writing-list article:hover{padding-left:22px;padding-right:22px;background:var(--signal)}
-.writing-list article:hover span,.writing-list article:hover p{color:var(--ink)}
-
-/* contact: six links, three per row on desktop */
-.contact-content>p.mailline{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin:34px 0 0;font:800 clamp(13px,1.6vw,19px)/1.2 var(--mono);text-transform:none;letter-spacing:.02em;color:var(--paper)}
-.mailline a{border-bottom:2px solid var(--signal);padding-bottom:3px;word-break:break-all}
-.mailline a:hover{color:var(--acid);border-color:var(--acid)}
-.copy-mail{font:800 10px/1 var(--mono);text-transform:uppercase;letter-spacing:.12em;border:2px solid currentColor;background:none;color:inherit;padding:9px 13px;cursor:pointer;transition:background .12s linear,color .12s linear,border-color .12s linear}
-.copy-mail:hover{background:var(--signal);border-color:var(--signal);color:var(--ink)}
-.copy-mail.done{background:var(--acid);border-color:var(--acid);color:var(--ink)}
-@media (min-width:761px){
-  .contact-links{grid-template-columns:repeat(3,1fr)}
-  .contact-links a:nth-child(3n){border-right:0}
-  .contact-links a:nth-child(-n+3){border-bottom:1px solid #57534b}
-}
-@media (max-width:1100px){.writing-list article{grid-template-columns:.35fr 1.4fr 1fr 25px}}
-@media (max-width:760px){
-  .writing-list article{grid-template-columns:1fr;gap:10px}
-  .writing-list article b{display:none}
-    .contact-links{grid-template-columns:1fr 1fr}
-  .contact-links a{border-right:1px solid #57534b;border-bottom:0}
-  .contact-links a:nth-child(2n){border-right:0}
-  .contact-links a:nth-child(-n+4){border-bottom:1px solid #57534b}
-}
-/* phones: sizes for the big headings live in the OCT 17 block below (each is sized from its own column). */
-@media (max-width:760px){
-  .stamps div{flex-wrap:wrap;gap:6px 18px}
-  .stamps span{flex-basis:100%;max-width:none;text-align:left}
-}
-/* =====================================================================
-   OCT 17 PASS: type system, proof ledger, responsive fixes.
-   Display type is now Archivo, loaded from Google Fonts. The old stack
-   (Arial Narrow) only exists on some machines, so everywhere else the
-   headings fell back to a wide face and bled out of their columns.
-   Each big heading is sized as min(its old vw size, a share of its own
-   column), so it can never be wider than the column it sits in.
-   The cqw shares come from measured word widths at 100px:
-   NIMIT/GOT NO/LIMIT 2.72em, BUILD. 2.38em, PRODUCTION. 5.07em,
-   WHAT I'VE 3.66em, ECOSYSTEM. 4.74em, TALK TO 2.95em.
-   ===================================================================== */
-.hero h1,.about-title h2,.insturix h2,.record-heading h2,.backing h2,.writing-heading h2,.contact h2,
-.stats strong,.production-list h3,.stamps div,.writing-list h3,.rec h3,.insturix::after{font-stretch:66%;font-weight:850}
-.hero-copy,.about-title,.ins-head,.rh-title,.backing-copy,.contact-content{container-type:inline-size}
-
-.hero h1{font-size:clamp(48px,min(10vw,33cqw),166px);letter-spacing:-.02em;line-height:.8;max-width:none}
-.hero h1,.about-title h2,.insturix h2,.record-heading h2,.backing h2,.writing-heading h2,.contact h2{overflow-wrap:anywhere}
-.hero-statement{max-width:30ch}
-/* caption beside the portrait: it was small dark text on a dark photo, so it now sits on a paper chip */
-.visual-index{background:var(--paper);border-left:3px solid var(--signal);padding:12px 18px 12px 14px}
-.visual-index span{font:800 11px/1.55 var(--mono);letter-spacing:.08em}
-/* the call-to-action button used to sit between the statement and the portrait; without it the portrait must not ride up over the name */
-@media (max-width:1100px){.hero-visual{margin-top:0}.hero-lower{margin-bottom:28px}}
-.about-title h2,.insturix h2,.record-heading h2,.backing h2,.writing-heading h2,.contact h2{letter-spacing:-.02em;line-height:.84}
-.about-title h2{font-size:clamp(44px,min(9vw,30cqw),150px)}
-.insturix h2{font-size:clamp(44px,min(9vw,42cqw),150px)}
-.record-heading h2{font-size:clamp(44px,min(9vw,25cqw),150px)}
-.backing h2{font-size:clamp(44px,min(8vw,30cqw),130px)}
-.contact h2{font-size:clamp(44px,min(13vw,54cqw),220px);max-width:none}
-.insturix::after{letter-spacing:-.03em}
-.stats strong{font-size:clamp(26px,2.5vw,40px);letter-spacing:-.01em;line-height:1.05}
-.stats span{font-size:11px}
-.stats>div{justify-content:flex-start;gap:12px}
-.stats>div{flex-direction:column;align-items:flex-start;justify-content:space-between;gap:16px}
-
-/* readability tweaks that go with the new fonts: the old tracking was tuned for Arial Narrow and Segoe UI */
-.hero h1,.about-title h2,.insturix h2,.record-heading h2,.backing h2,.writing-heading h2,.contact h2,
-.stats strong,.production-list h3,.stamps div,.writing-list h3,.rec h3{word-spacing:.1em}
-.wordmark{letter-spacing:-.045em}
-.about-copy .lede{letter-spacing:-.03em}
-.hero-card.light strong{color:var(--ink)}
-/* hero corner note: it was paper-coloured on paper and ran under the third card, so it is now readable and only shows where it has room */
-.hero-location{color:var(--ink)}
-.hero-location span{color:var(--muted)}
-@media (max-width:1499px){.hero-location{display:none}}
-.writing-list article>span{font-size:12px;letter-spacing:.06em;color:var(--ink)}
-@media (max-width:1100px){
-  .hero h1{font-size:clamp(48px,min(15vw,33cqw),160px)}
-}
-@media (max-width:760px){
-  .hero h1{font-size:clamp(48px,min(23vw,33cqw),112px)}
-  .about-title h2{font-size:clamp(44px,min(21vw,30cqw),105px)}
-  .insturix h2{font-size:clamp(44px,min(21vw,42cqw),105px)}
-  .record-heading h2{font-size:clamp(44px,min(21vw,25cqw),105px)}
-  .backing h2{font-size:clamp(44px,min(21vw,30cqw),105px)}
-  .contact h2{font-size:clamp(44px,min(18vw,54cqw),88px)}
-  .stats strong{font-size:clamp(26px,8vw,36px)}
-}
-
-/* insturix: fact rows, easier to read on black */
-.ins-link{display:inline-block;color:var(--paper);border-bottom-color:var(--signal)}
-.production-list h3{font-size:clamp(32px,3.6vw,62px);letter-spacing:-.01em;line-height:.9;overflow-wrap:anywhere}
-.production-list p{font-size:clamp(15px,1.15vw,17px);line-height:1.5;color:#cfcac0;max-width:46ch}
-.production-list b{color:#cfcac0}
-
-/* proof: a plain ledger instead of cards */
-.rec-list{margin-top:clamp(50px,7vw,96px);border-top:2px solid var(--ink)}
-.rec{display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1.5fr) minmax(0,2.3fr) minmax(0,1fr);grid-template-areas:"when main points tags";column-gap:clamp(18px,2.6vw,44px);row-gap:14px;align-items:start;padding:clamp(24px,2.8vw,38px) clamp(8px,1vw,16px);border-bottom:2px solid var(--ink);transition:background .12s linear,color .12s linear}
-.rec:hover{background:var(--ink);color:var(--paper)}
-.rec-when{grid-area:when;font:700 12px/1.55 var(--mono);text-transform:uppercase;letter-spacing:.06em;padding-top:.5em}
-.rec-main{grid-area:main;min-width:0}
-.rec h3{margin:0;font-family:var(--display);text-transform:uppercase;font-size:clamp(30px,3.2vw,50px);line-height:.92;letter-spacing:-.01em;overflow-wrap:anywhere}
-.rec-role{margin:10px 0 0;font:600 15px/1.35 var(--sans);color:var(--muted)}
-.rec:hover .rec-role{color:#bdb8ae}
-.rec-link{display:inline-block;margin-top:16px;font:800 11px/1 var(--mono);text-transform:uppercase;letter-spacing:.08em;border-bottom:2px solid currentColor;padding-bottom:4px}
-.rec-points{grid-area:points;margin:0;padding:0;list-style:none;display:grid;gap:10px;font-size:clamp(15px,1.12vw,17px);line-height:1.5;color:#26241f;min-width:0}
-.rec-points li{position:relative;padding-left:20px}
-.rec-points li::before{content:"";position:absolute;left:0;top:.6em;width:7px;height:7px;background:var(--signal)}
-.rec:hover .rec-points{color:var(--paper)}
-.rec-tags{grid-area:tags;display:flex;flex-wrap:wrap;gap:6px;align-content:flex-start;justify-content:flex-end;min-width:0}
-.rec-tags span{font:700 10.5px/1 var(--mono);text-transform:uppercase;letter-spacing:.07em;border:1.5px solid currentColor;padding:6px 8px;white-space:nowrap}
-.rec.featured{background:var(--signal)}
-.rec.featured .rec-role{color:#2b150d}
-.rec.featured .rec-points li::before{background:var(--ink)}
-.rec.featured:hover{background:var(--ink);color:var(--paper)}
-.rec.featured:hover .rec-points li::before{background:var(--signal)}
-@media (max-width:1100px){
-  .rec{grid-template-columns:minmax(120px,.42fr) minmax(0,1.58fr);grid-template-areas:"when main" "tags points"}
-  .rec-tags{justify-content:flex-start}
-}
-@media (max-width:760px){
-  .rec{grid-template-columns:minmax(0,1fr);grid-template-areas:"when" "main" "points" "tags";row-gap:12px}
-}
-
-/* backing: stamps wrap inside their column instead of bleeding out of it */
-.stamps div{min-width:0;font-size:clamp(24px,2.5vw,40px);letter-spacing:-.01em;overflow-wrap:anywhere}
-@media (min-width:761px){.stamps span{max-width:13em}}
-
-/* after hours: wider description column, no empty arrow column */
-.writing-list article{grid-template-columns:minmax(0,.42fr) minmax(0,1fr) minmax(0,2fr);column-gap:clamp(18px,3vw,44px);align-items:start}
-.writing-list h3{font-size:clamp(30px,3.2vw,50px);letter-spacing:-.01em;line-height:.95;overflow-wrap:anywhere}
-.writing-list p{font-size:clamp(15px,1.12vw,17px);line-height:1.5;color:#26241f;max-width:62ch}
-@media (max-width:1100px){
-  .writing-list article{grid-template-columns:minmax(110px,.35fr) minmax(0,1.65fr);row-gap:10px}
-  .writing-list article>span{grid-column:1;grid-row:1}
-  .writing-list article>h3{grid-column:2;grid-row:1}
-  .writing-list article>p{grid-column:2;grid-row:2}
-}
-@media (max-width:760px){
-  .writing-list article{grid-template-columns:minmax(0,1fr);gap:10px}
-  .writing-list article>span,.writing-list article>h3,.writing-list article>p{grid-column:1;grid-row:auto}
-}
-
-@media (prefers-reduced-motion:reduce){
-  .js .hero h1 span{transform:none!important;clip-path:none!important;transition:none!important}
-  .js .stagger > *{opacity:1!important;animation:none!important}
-  .js .portrait-wrap img{opacity:1!important;transform:none!important;transition:none!important}
-  .js .orbit-a,.js .orbit-b{animation:none!important}
-  .js .site-header{transition:none!important}
-}
-</style>
+<footer class="wrap">
+  <span>© 2026 Nimit Jain</span>
+  <a href="#top">Back to top</a>
+</footer>
 
 <script>
 (() => {
-  'use strict';
-  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // today's line on the timeline: months since October 2022
+  const d = new Date(), m = (d.getFullYear() - 2022) * 12 + d.getMonth() - 9 + (d.getDate() - 1) / 31;
+  if (m > 40 && m < 63) document.getElementById('now').style.setProperty('--m', m.toFixed(2));
 
-  /* ---- copy email: works with or without a mail client installed ---- */
-  document.querySelectorAll('.copy-mail').forEach(btn => {
-    const label = btn.textContent;
-    let timer = null;
-    const done = ok => {
-      btn.textContent = ok ? 'Copied' : 'Copy failed';
-      btn.classList.toggle('done', ok);
-      clearTimeout(timer);
-      timer = setTimeout(() => { btn.textContent = label; btn.classList.remove('done'); }, 1800);
-    };
-    const fallback = text => {
-      const t = document.createElement('textarea');
-      t.value = text; t.setAttribute('readonly', '');
-      t.style.cssText = 'position:fixed;top:0;left:0;opacity:0';
-      document.body.appendChild(t); t.select();
-      let ok = false;
-      try { ok = document.execCommand('copy'); } catch (e) {}
-      document.body.removeChild(t);
-      done(ok);
-    };
-    btn.addEventListener('click', () => {
-      const text = btn.dataset.mail;
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(text).then(() => done(true), () => fallback(text));
-      } else fallback(text);
-    });
+  // bars draw once when the chart comes into view; without JS or an observer they are simply there
+  const chart = document.querySelector('.chart');
+  if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    // two frames first: if the browser is not painting, the bars are never hidden
+    requestAnimationFrame(() => requestAnimationFrame(() => {
+      chart.classList.add('grow');
+      const show = () => chart.classList.add('in');
+      new IntersectionObserver((e, o) => { if (e[0].isIntersecting) { show(); o.disconnect(); } }, { threshold: .15 }).observe(chart);
+      setTimeout(show, 4000);
+    }));
+  }
+
+  const b = document.querySelector('[data-mail]');
+  b.addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(b.dataset.mail); b.textContent = 'Copied'; }
+    catch { b.textContent = 'Press Ctrl+C'; getSelection().selectAllChildren(b.previousElementSibling); }
+    setTimeout(() => { b.textContent = 'Copy'; }, 1800);
   });
-
-  /* ---- stagger groups. Fail-open: the hidden state only exists once the
-         .stagger class is on the container, so a script error shows content. ---- */
-  const groups = document.querySelectorAll('.hero-cards, .rec-list, .stats, .production-list, .writing-list');
-  groups.forEach(g => g.classList.add('stagger'));
-  const showGroups = () => groups.forEach(g => g.classList.add('stagger-in'));
-  if (reduced || !('IntersectionObserver' in window)) {
-    showGroups();
-  } else {
-    const io = new IntersectionObserver(entries => {
-      entries.forEach(e => {
-        if (!e.isIntersecting) return;
-        e.target.classList.add('stagger-in');
-        io.unobserve(e.target);
-      });
-    }, { threshold: 0.06, rootMargin: '0px 0px -6% 0px' });
-    groups.forEach(g => io.observe(g));
-    setTimeout(() => { if (!document.querySelector('.stagger.stagger-in')) showGroups(); }, 1900);
-  }
-
-  if (reduced) return;
-
-  /* ---- magnetic buttons ---- */
-  if (window.matchMedia('(hover:hover) and (pointer:fine)').matches) {
-    document.querySelectorAll('.button, .nav-cta').forEach(btn => {
-      let raf = null;
-      btn.addEventListener('pointermove', e => {
-        if (raf) return;
-        raf = requestAnimationFrame(() => {
-          const r = btn.getBoundingClientRect();
-          const dx = (e.clientX - (r.left + r.width / 2)) / r.width;
-          const dy = (e.clientY - (r.top + r.height / 2)) / r.height;
-          btn.classList.add('mo-mag');
-          btn.style.transform = `translate(${(dx * 9).toFixed(1)}px, ${(dy * 7).toFixed(1)}px)`;
-          raf = null;
-        });
-      });
-      btn.addEventListener('pointerleave', () => {
-        if (raf) { cancelAnimationFrame(raf); raf = null; }
-        btn.classList.remove('mo-mag');
-        btn.style.transform = '';
-      });
-    });
-  }
-
-  /* ---- header hairline off the top (height never changes) ---- */
-  (() => {
-    const header = document.querySelector('.site-header');
-    if (!header) return;
-    let tick = false;
-    const upd = () => { header.classList.toggle('mo-scrolled', window.scrollY > 90); tick = false; };
-    window.addEventListener('scroll', () => { if (!tick) { tick = true; requestAnimationFrame(upd); } }, { passive: true });
-    upd();
-  })();
-
-  /* ---- nav labels scramble on hover: time based, and always restored on
-         leave, blur and tab-hide, so a starved timer can never strand a
-         link reading as noise ---- */
-  (() => {
-    const CH = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ#%&/';
-    const stoppers = [];
-    document.querySelectorAll('.site-nav > a:not(.nav-cta)').forEach(el => {
-      const real = el.textContent;
-      let raf = null;
-      const stop = () => { if (raf) { cancelAnimationFrame(raf); raf = null; } el.textContent = real; };
-      stoppers.push(stop);
-      el.addEventListener('pointerenter', () => {
-        if (raf) return;
-        let t0 = null;
-        const step = ts => {
-          if (!t0) t0 = ts;
-          const p = Math.min((ts - t0) / 360, 1);
-          const settled = p * real.length;
-          el.textContent = real.split('').map((c, k) =>
-            c === ' ' ? ' ' : (k < settled ? real[k] : CH[(Math.random() * CH.length) | 0])
-          ).join('');
-          if (p < 1) raf = requestAnimationFrame(step);
-          else { raf = null; el.textContent = real; }
-        };
-        raf = requestAnimationFrame(step);
-      });
-      el.addEventListener('pointerleave', stop);
-      el.addEventListener('blur', stop);
-    });
-    document.addEventListener('visibilitychange', () => { if (document.hidden) stoppers.forEach(f => f()); });
-  })();
-
-  /* ---- orbits drift with the pointer, matching the phoenix ---- */
-  (() => {
-    const visual = document.querySelector('.hero-visual');
-    if (!visual) return;
-    const orbs = visual.querySelectorAll('.orbit');
-    if (!orbs.length) return;
-    let raf = null;
-    visual.addEventListener('pointermove', e => {
-      if (raf) return;
-      raf = requestAnimationFrame(() => {
-        const r = visual.getBoundingClientRect();
-        const x = (e.clientX - r.left) / r.width - 0.5;
-        const y = (e.clientY - r.top) / r.height - 0.5;
-        orbs.forEach((o, i) => {
-          const k = i ? 16 : 9;
-          o.style.translate = `${(x * k).toFixed(1)}px ${(y * k * 0.8).toFixed(1)}px`;
-        });
-        raf = null;
-      });
-    }, { passive: true });
-    visual.addEventListener('pointerleave', () => { orbs.forEach(o => { o.style.translate = '0px 0px'; }); });
-  })();
 })();
 </script>
-
 </body>
 </html>
